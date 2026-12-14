@@ -1,6 +1,15 @@
-MIT License
+MIT License (Repository Index, Sync Scripts, and Catalog Metadata Only)
 
 Copyright (c) 2026 Noumi
+
+SCOPE NOTICE:
+This MIT License applies ONLY to Noumi's repository automation scripts (scripts/),
+directory index files (README.md, docs/*.md), and catalog metadata (manifest.json).
+
+The 165 linked presales resources hosted at noumi.ai/resources include both
+Noumi-authored templates (free to use and adapt) and curated third-party
+open-source/open-licensed works (Apache-2.0, MIT, CC BY 4.0, ISC, etc.).
+Each linked asset remains governed by its original authorship and license terms.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

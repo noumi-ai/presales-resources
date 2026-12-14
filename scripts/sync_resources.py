@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Sync all 165 presales templates, AI skills, and guides from noumi.ai/resources into README.md and docs/<stage>.md."""
+"""Sync all presales templates, guides, and curated AI skills from noumi.ai/resources
+into README.md, manifest.json, and docs/<stage>.md with accurate authorship and license metadata."""
 
 import argparse
 import concurrent.futures
@@ -9,7 +10,7 @@ import re
 import urllib.request
 from datetime import datetime, timezone
 
-UA = "Mozilla/5.0 (compatible; NoumiResourcesSync/1.0; +https://noumi.ai/resources)"
+UA = "Mozilla/5.0 (compatible; NoumiResourcesSync/2.0; +https://noumi.ai/resources)"
 
 STAGE_ORDER = [
     ("discovery-qualification", "Discovery & qualification", "Account dossiers, stakeholder maps, call prep briefs, and qualification scorecards"),
@@ -48,11 +49,32 @@ def fetch_text(url, retries=3):
     raise last_err
 
 
+def extract_author_and_license(node):
+    author = ""
+    raw_author = node.get("author")
+    if isinstance(raw_author, dict):
+        author = (raw_author.get("name") or "").strip()
+    elif isinstance(raw_author, list) and raw_author:
+        first = raw_author[0]
+        author = (first.get("name") if isinstance(first, dict) else str(first)).strip()
+    elif isinstance(raw_author, str):
+        author = raw_author.strip()
+
+    lic = ""
+    raw_lic = node.get("license")
+    if isinstance(raw_lic, dict):
+        lic = (raw_lic.get("name") or raw_lic.get("url") or "").strip()
+    elif isinstance(raw_lic, str):
+        lic = raw_lic.strip()
+    return author, lic
+
+
 def parse_detail(url):
     slug = url.rstrip("/").split("/")[-1]
     html = fetch_text(url)
     ld_blocks = re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S)
     stage_name, stage_slug, title, short_desc, meta_desc = "General", "general", "", "", ""
+    author, license_name = "", ""
     for blk in ld_blocks:
         try:
             data = json.loads(blk)
@@ -69,12 +91,22 @@ def parse_detail(url):
                     if "/resources/" in iu:
                         stage_slug = iu.rstrip("/").split("/")[-1]
             elif t in ("SoftwareSourceCode", "DigitalDocument", "CreativeWork", "TechArticle", "Article"):
-                title = node.get("name") or title
-                short_desc = node.get("description") or short_desc
+                if not title:
+                    title = node.get("name") or title
+                if not short_desc:
+                    short_desc = node.get("description") or short_desc
+                a, l = extract_author_and_license(node)
+                if a and not author:
+                    author = a
+                if l and not license_name:
+                    license_name = l
             elif t == "WebPage":
                 if not title:
                     title = node.get("name") or ""
                 meta_desc = node.get("description") or meta_desc
+
+    if author == "Noumi" and not license_name:
+        license_name = "Free to use and adapt"
 
     prefix = f"/assets/free-library/{slug}/"
     own_assets = sorted(set(re.findall(re.escape(prefix) + r'[^"\'>\s\\]+', html)))
@@ -98,6 +130,8 @@ def parse_detail(url):
         "kind": kind,
         "stage_slug": stage_slug,
         "stage_name": stage_name,
+        "author": author or "See resource page",
+        "license": license_name or "See resource page",
         "skill_md_url": skill_md_url,
         "cover_url": cover_url,
         "formats": exts,
@@ -120,7 +154,6 @@ def format_badge(item):
 
 
 def build_repo(repo_root, raw_catalog):
-    # Re-classify accurately using skill_md_url
     catalog = []
     for x in raw_catalog:
         it = dict(x)
@@ -135,6 +168,8 @@ def build_repo(repo_root, raw_catalog):
     total = len(catalog)
     n_skills = sum(1 for x in catalog if x["kind"] == "skill")
     n_templates = total - n_skills
+    n_noumi = sum(1 for x in catalog if x.get("author") == "Noumi")
+    n_third_party = total - n_noumi
 
     by_stage = {}
     by_slug = {x["slug"]: x for x in catalog}
@@ -158,41 +193,39 @@ def build_repo(repo_root, raw_catalog):
             f"| **[{st_label}](docs/{st_slug}.md)** | {st_blurb} | {tp_cnt} | {sk_cnt} | [Open Gallery →]({stage_web}) |"
         )
 
-        # Write dedicated stage doc
         doc_lines = [
             f"# {st_label} — Free Presales Templates & AI Skills ({len(items)} Assets)",
             "",
             f"> {st_blurb}",
             f"> Browse interactive previews & zero-signup downloads: **[noumi.ai/resources/{st_slug}]({stage_web})** · [← Back to All 10 Stages](../README.md)",
             "",
-            "| Resource | Type / Format | What You Get | Direct Link |",
-            "| :--- | :--- | :--- | :--- |",
+            "| Resource | Type / Format | Author & License | What You Get | Direct Link |",
+            "| :--- | :--- | :--- | :--- | :--- |",
         ]
         for it in items:
             desc = md_escape(it["description"])
-            if len(desc) > 155:
-                desc = desc[:152].rstrip() + "..."
+            if len(desc) > 140:
+                desc = desc[:137].rstrip() + "..."
             link = f"https://noumi.ai/resources/{it['slug']}?utm_source=github-resources"
-            doc_lines.append(f"| **{md_escape(it['title'])}** | {format_badge(it)} | {desc} | [Preview & Download →]({link}) |")
+            attrib = f"{md_escape(it['author'])} · `{md_escape(it['license'])}`"
+            doc_lines.append(f"| **{md_escape(it['title'])}** | {format_badge(it)} | {attrib} | {desc} | [Preview & Download →]({link}) |")
         doc_lines.append("")
         with open(os.path.join(docs_dir, f"{st_slug}.md"), "w", encoding="utf-8") as f:
             f.write("\n".join(doc_lines))
 
-        # Concise top picks for main README
         picks = items[:4]
         hl = [f"### {st_label} ({len(items)} assets) — [See full list →](docs/{st_slug}.md)", ""]
         for p in picks:
             link = f"https://noumi.ai/resources/{p['slug']}?utm_source=github-resources"
             d = md_escape(p["description"])
-            if len(d) > 125:
-                d = d[:122].rstrip() + "..."
-            hl.append(f"- **[{md_escape(p['title'])}]({link})** ({format_badge(p)}) — {d}")
+            if len(d) > 120:
+                d = d[:117].rstrip() + "..."
+            hl.append(f"- **[{md_escape(p['title'])}]({link})** ({format_badge(p)}, {md_escape(p['author'])}) — {d}")
         if len(items) > 4:
             hl.append(f"- *[+ {len(items) - 4} more in {st_label} →](docs/{st_slug}.md)*")
         hl.append("")
         stage_highlights.append("\n".join(hl))
 
-    # Visual featured cards (3 per row, 2 rows = 6 flagship previews using noumi.ai CDN images)
     feat_items = [by_slug[s] for s in FEATURED_SLUGS if s in by_slug and by_slug[s].get("cover_url")]
     showcase_html = []
     if len(feat_items) >= 3:
@@ -213,7 +246,6 @@ def build_repo(repo_root, raw_catalog):
             showcase_html.append("  </tr>")
         showcase_html.append("</table>")
 
-    # Save manifest.json
     with open(os.path.join(repo_root, "manifest.json"), "w", encoding="utf-8") as f:
         json.dump(
             {
@@ -221,7 +253,10 @@ def build_repo(repo_root, raw_catalog):
                 "total": total,
                 "skills_count": n_skills,
                 "templates_and_guides_count": n_templates,
+                "noumi_authored_count": n_noumi,
+                "third_party_curated_count": n_third_party,
                 "source": "https://noumi.ai/resources",
+                "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
                 "items": [
                     {
                         "slug": x["slug"],
@@ -229,6 +264,8 @@ def build_repo(repo_root, raw_catalog):
                         "kind": x["kind"],
                         "stage_slug": x["stage_slug"],
                         "stage_name": x["stage_name"],
+                        "author": x["author"],
+                        "license": x["license"],
                         "url": f"https://noumi.ai/resources/{x['slug']}?utm_source=github-resources",
                         "cover_url": x.get("cover_url"),
                         "formats": x.get("formats", []),
@@ -253,17 +290,17 @@ def build_repo(repo_root, raw_catalog):
   <a href="#presales-scenarios--pain-points-solved"><strong>Scenarios &amp; Pain Points</strong></a> ·
   <a href="#featured-previews-zero-sign-up-download"><strong>Featured Previews</strong></a> ·
   <a href="#all-10-presales-deal-stages-{total}-assets"><strong>All {total} Resources</strong></a> ·
-  <a href="https://github.com/noumi-ai/presales-skills"><strong>Install {n_skills} AI Skills</strong></a> ·
+  <a href="https://github.com/noumi-ai/presales-skills"><strong>Curated {n_skills} AI Skills</strong></a> ·
   <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Web Gallery</strong></a>
 </p>
 
-# Free Presales Templates, Workbooks & AI Skills ({total} Resources)
+# Free Presales Templates, Workbooks & Curated AI Skills ({total} Resources)
 
 ## What This Repository Is
 
-**`noumi-ai/presales-resources`** is an open, structured directory of **{total} free B2B presales assets**—including **{n_templates} editable templates and reference guides** (Excel `.xlsx`, Word `.docx`, PowerPoint `.pptx`, Draw.io `.drawio`, and YAML/PlantUML blueprints) plus **{n_skills} installable AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
+**`noumi-ai/presales-resources`** is an open, structured directory of **{total} free B2B presales assets**—including **{n_templates} editable templates and reference guides** ({n_noumi} authored by Noumi plus curated open-licensed templates in `.xlsx`, `.docx`, `.pptx`, `.drawio`, and PlantUML) and **{n_skills} curated open-source AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
 
-Every item links directly to its visual page preview and zero-signup download page on the [Noumi Free Presales Library](https://noumi.ai/resources?utm_source=github-resources) so this repository stays fast, searchable, and automatically up to date.
+Every item links directly to its visual page preview and zero-signup download page on the [Noumi Free Presales Library](https://noumi.ai/resources?utm_source=github-resources), along with transparent authorship and license attribution in each stage table (`docs/*.md`) and at [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
 ---
 
@@ -272,7 +309,7 @@ Every item links directly to its visual page preview and zero-signup download pa
 - **Sales Engineers (SEs) & Solution Consultants (SCs)** who need client-ready RFP matrices, PoC plans, Mutual Action Plans (MAPs), and executive decks without starting from blank files.
 - **Solutions Architects (SAs)** looking for editable AWS/Azure/GCP architecture templates, C4 models, security review checklists, and integration runbooks.
 - **Presales Leaders & RevOps / Proposal Managers** standardizing qualification scorecards, bid/no-bid memos, CFO TCO models, SOW handoffs, and QBR templates across a team.
-- **B2B Technical Founders** running enterprise technical sales cycles without a dedicated proposal team.
+- **Technical Founders** running enterprise technical sales cycles without a dedicated proposal team.
 
 ---
 
@@ -285,15 +322,6 @@ Every item links directly to its visual page preview and zero-signup download pa
 | **Inconsistent cloud &amp; security diagrams** slow down technical architecture reviews and security sign-off | [Architecture &amp; Diagrams](docs/architecture-diagrams.md) | [AWS Draw.io Diagrams](https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources), [C4 PlantUML Templates](https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources), [Azure Landing Zone Checklist](https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources) |
 | **PoCs drag on without exit criteria** and champions struggle to justify budget to the CFO | [PoC &amp; Mutual Plans](docs/poc-pov.md) · [Business Case &amp; ROI](docs/business-case-roi.md) | [PoC Success Criteria (DOCX)](https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources), [Mutual Action Plan Tracker (XLSX)](https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources), [Cloud vs. On-Prem TCO Model (XLSX)](https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources) |
 | **Rocky sales-to-delivery handoffs** cause post-sale surprises and scope disputes | [Proposal, SOW &amp; Handoff](docs/proposal-sow-handoff.md) | [Software Implementation SOW (DOCX)](https://noumi.ai/resources/software-implementation-statement-of-work?utm_source=github-resources), [Kickoff Roadmap Deck (PPTX)](https://noumi.ai/resources/software-implementation-kickoff-roadmap-deck?utm_source=github-resources), [Deliverable Acceptance Criteria (DOCX)](https://noumi.ai/resources/deliverable-expectations-and-acceptance-criteria?utm_source=github-resources) |
-
----
-
-## Why This Resource Library Is One of a Kind
-
-1. **Full 10-stage B2B presales coverage in one structured repo** — instead of hunting across 20 scattered blogs, every stage from Discovery and Demo Prototyping through Architecture, RFP/Security, PoC, ROI, SOW, and QBR lives in one unified taxonomy (`docs/*.md`).
-2. **Real worked examples, not empty shells** — flagship workbooks include populated sample rows, formulas, dashboards, and quality gates alongside clean blank tabs.
-3. **Templates + AI Agent Skills paired together** — download editable Office/Draw.io files here, or install all {n_skills} matching AI workflows directly into Claude Code, Cursor, Codex, or Gemini CLI via [`noumi-ai/presales-skills`](https://github.com/noumi-ai/presales-skills).
-4. **Zero sign-up wall &amp; daily auto-sync** — no corporate email forms, no PDF paywalls, continuously synced with [noumi.ai/resources](https://noumi.ai/resources?utm_source=github-resources).
 
 ---
 
@@ -317,36 +345,20 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 ---
 
-## Install All {n_skills} Matching AI Agent Skills
+## Licensing & Attribution
 
-```bash
-npx skills add noumi-ai/presales-skills
-```
-
----
-
-## Frequently Asked Questions (FAQ)
-
-### Where can Sales Engineers download free, editable RFP, PoC, and SOW templates without giving a work email?
-Every template indexed in `noumi-ai/presales-resources` (87 editable `.xlsx`, `.docx`, `.pptx`, and `.drawio` assets plus 2 reference guides) can be previewed page-by-page and downloaded with zero email gate at [noumi.ai/resources](https://noumi.ai/resources?utm_source=github-resources).
-
-### What presales deal stages are included in this collection?
-All 10 core B2B presales stages: Discovery &amp; qualification, Demo &amp; prototypes, PoC &amp; mutual plans, Architecture &amp; diagrams, Integration &amp; migration, RFP/security &amp; compliance, Business case &amp; ROI, Proposal/SOW &amp; handoff, Competitive intelligence, and Presales ops &amp; QBR.
-
-### How does this GitHub index differ from the Noumi web workspace?
-Use this repository and the free downloads when you want standalone templates or local CLI skills to edit manually. When a complex enterprise deal requires parsing 200-page RFPs, reconciling addendum emails, and keeping proposals, matrices, and architecture docs synchronized with exact source quotes inside an encrypted, isolated workspace, you can run the workflow in [Noumi](https://noumi.ai?utm_source=github-resources).
-
-### Can I request or contribute a presales template?
-Yes — [open a Resource Submission Issue](../../issues/new?template=submit-resource.yml) with the presales scenario and deliverable format you need.
+- **Repository Index &amp; Scripts**: This repository's Markdown index, `manifest.json`, and sync script are licensed by Noumi under [MIT](LICENSE).
+- **Noumi-Authored Templates ({n_noumi} assets)**: Free to download, use, and adapt for internal and client presales work.
+- **Curated Third-Party Resources ({n_third_party} assets)**: Redistributed/linked under their respective original open-source or open-content licenses (`Apache-2.0`, `MIT`, `CC BY 4.0`, `ISC`, etc.). See each stage table in `docs/*.md`, [`noumi-ai/presales-skills/THIRD_PARTY_NOTICES.md`](https://github.com/noumi-ai/presales-skills/blob/main/THIRD_PARTY_NOTICES.md), and [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
 ---
 
-*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `{today}`) · Licensed under [MIT](LICENSE).*
+*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `{today}`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
 """
     with open(os.path.join(repo_root, "README.md"), "w", encoding="utf-8") as f:
         f.write(readme)
 
-    print(f"Built presales-resources: {total} items ({n_templates} templates/guides + {n_skills} skills) across 10 docs/")
+    print(f"Built presales-resources: {total} items ({n_noumi} Noumi + {n_third_party} curated third-party) across 10 docs/")
 
 
 def main():

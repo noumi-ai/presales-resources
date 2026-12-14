@@ -1,1516 +1,23 @@
 {
-  "updated_at": "2026-12-14T05:10:30Z",
+  "updated_at": "2026-12-14T17:10:02Z",
   "total": 165,
   "skills_count": 76,
   "templates_and_guides_count": 89,
+  "noumi_authored_count": 53,
+  "third_party_curated_count": 112,
   "source": "https://noumi.ai/resources",
+  "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
   "items": [
-    {
-      "slug": "architecture-threat-model-and-data-flow-review",
-      "title": "STRIDE threat model and data-flow review skill",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/architecture-threat-model-and-data-flow-review?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/architecture-threat-model-and-data-flow-review/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "auto-routed-architecture-diagrams-in-draw-io",
-      "title": "Create auto-routed Draw.io architecture and ER diagrams",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/auto-routed-architecture-diagrams-in-draw-io?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/auto-routed-architecture-diagrams-in-draw-io/cover.webp",
-      "formats": [
-        "drawio",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "aws-architecture-diagrams-in-draw-io",
-      "title": "Build editable AWS architecture diagrams in draw.io",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/aws-architecture-diagrams-in-draw-io/cover.webp",
-      "formats": [
-        "drawio",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "aws-infrastructure-diagrams-from-yaml",
-      "title": "Model AWS network topologies with YAML diagram files",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/aws-infrastructure-diagrams-from-yaml?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/aws-infrastructure-diagrams-from-yaml/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "aws-private-vpc-generative-ai-architecture",
-      "title": "AWS private VPC diagrams for GenAI design",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/aws-private-vpc-generative-ai-architecture?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/aws-private-vpc-generative-ai-architecture/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "aws-threat-composer-model-for-a-genai-chatbot",
-      "title": "AWS Threat Composer files for a GenAI chatbot",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/aws-threat-composer-model-for-a-genai-chatbot?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/aws-threat-composer-model-for-a-genai-chatbot/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-enterprise-infrastructure-planning-skill",
-      "title": "Plan Azure landing zones and CIDR sizing for enterprise",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/azure-enterprise-infrastructure-planning-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-enterprise-infrastructure-planning-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-landing-zone-architecture-review-checklist",
-      "title": "Azure landing zone architecture assessment workbook",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-landing-zone-architecture-review-checklist/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-resource-topology-and-mermaid-diagrams",
-      "title": "Turn Azure resource inventories into Mermaid topologies",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/azure-resource-topology-and-mermaid-diagrams?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-resource-topology-and-mermaid-diagrams/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-retrieval-augmented-generation-blueprint",
-      "title": "Azure RAG architecture and ingestion diagrams",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/azure-retrieval-augmented-generation-blueprint?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-retrieval-augmented-generation-blueprint/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "c4-architecture-diagram-templates-for-plantuml",
-      "title": "Model multi-level systems with C4 PlantUML templates",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/c4-architecture-diagram-templates-for-plantuml/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "draw-io-diagram-creation-with-an-mcp-workspace",
-      "title": "Build editable Draw.io diagrams in an MCP workspace",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/draw-io-diagram-creation-with-an-mcp-workspace?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/draw-io-diagram-creation-with-an-mcp-workspace/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "editorial-diagram-design-for-technical-briefings",
-      "title": "Editorial diagram design skill for technical briefings",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/editorial-diagram-design-for-technical-briefings?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/editorial-diagram-design-for-technical-briefings/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "excalidraw-software-architecture-pattern-libraries",
-      "title": "Sketch system designs with Excalidraw pattern libraries",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/excalidraw-software-architecture-pattern-libraries?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/excalidraw-software-architecture-pattern-libraries/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "google-cloud-security-architecture-review-skill",
-      "title": "Google Cloud Well-Architected security review skill",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/google-cloud-security-architecture-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/google-cloud-security-architecture-review-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "google-cloud-solution-architecture-review-skill",
-      "title": "Draft GCP architecture briefs with trade-off analysis",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/google-cloud-solution-architecture-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/google-cloud-solution-architecture-review-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "html-visual-explanations-for-system-workflows",
-      "title": "Build interactive HTML replays for technical workflows",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/html-visual-explanations-for-system-workflows?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/html-visual-explanations-for-system-workflows/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-architecture-diagramming-with-archify",
-      "title": "Interactive architecture diagram skill with Archify",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/interactive-architecture-diagramming-with-archify?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-architecture-diagramming-with-archify/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "kubernetes-architecture-icons-and-visio-stencil",
-      "title": "Build cluster diagrams with Kubernetes Visio stencils",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/kubernetes-architecture-icons-and-visio-stencil?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/kubernetes-architecture-icons-and-visio-stencil/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "live-excalidraw-architecture-workshop-canvas",
-      "title": "Draft an Excalidraw workshop architecture canvas",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/live-excalidraw-architecture-workshop-canvas?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/live-excalidraw-architecture-workshop-canvas/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "markdown-architectural-decision-record-template",
-      "title": "Document technical trade-offs with MADR templates",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/markdown-architectural-decision-record-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/markdown-architectural-decision-record-template/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "mermaid-architecture-and-c4-diagram-templates",
-      "title": "Author cloud and C4 views with Mermaid templates",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/mermaid-architecture-and-c4-diagram-templates?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/mermaid-architecture-and-c4-diagram-templates/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "owasp-threat-dragon-stride-model-examples",
-      "title": "OWASP Threat Dragon v2 STRIDE JSON model files",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/owasp-threat-dragon-stride-model-examples?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/owasp-threat-dragon-stride-model-examples/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "publish-mermaid-architecture-diagrams-in-word",
-      "title": "Export Mermaid architecture briefs to Word documents",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/publish-mermaid-architecture-diagrams-in-word?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/publish-mermaid-architecture-diagrams-in-word/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "python-cloud-architecture-diagram-recipes",
-      "title": "Generate cloud topologies with Python diagram recipes",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/python-cloud-architecture-diagram-recipes?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/python-cloud-architecture-diagram-recipes/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "svg-architecture-sequence-and-data-flow-diagrams",
-      "title": "Create SVG architecture, sequence and data-flow views",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/svg-architecture-sequence-and-data-flow-diagrams?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/svg-architecture-sequence-and-data-flow-diagrams/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "system-architecture-diagrams-with-stack-icons",
-      "title": "Map enterprise stack architectures with service icons",
-      "kind": "skill",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/system-architecture-diagrams-with-stack-icons?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/system-architecture-diagrams-with-stack-icons/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-multi-tenant-saas-architecture-checklist",
-      "title": "Azure multi-tenant SaaS architecture review workbook",
-      "kind": "template",
-      "stage_slug": "architecture-diagrams",
-      "stage_name": "Architecture & diagrams",
-      "url": "https://noumi.ai/resources/azure-multi-tenant-saas-architecture-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-multi-tenant-saas-architecture-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "azure-and-ai-workload-cost-analysis-skill",
-      "title": "Analyze Azure and AI workload spend with a FinOps skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/azure-and-ai-workload-cost-analysis-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-and-ai-workload-cost-analysis-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-architecture-cost-and-tco-estimation-skill",
-      "title": "Azure architecture cost and 3-year TCO skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/azure-architecture-cost-and-tco-estimation-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-architecture-cost-and-tco-estimation-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-commitment-savings-and-tco-review-skill",
-      "title": "Review Azure RI and savings plan TCO with a FinOps skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/azure-commitment-savings-and-tco-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-commitment-savings-and-tco-review-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-finops-cost-optimization-checklist",
-      "title": "Review cloud waste with an Azure FinOps cost checklist",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/azure-finops-cost-optimization-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-finops-cost-optimization-checklist/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "executive-business-case-presentation-skill",
-      "title": "Build an executive business case deck with an AI skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/executive-business-case-presentation-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-business-case-presentation-skill/cover.webp",
-      "formats": [
-        "md",
-        "pptx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "executive-summary-writing-and-revision-skill",
-      "title": "Revise deal briefs with an executive summary skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/executive-summary-writing-and-revision-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-summary-writing-and-revision-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "trade-study-and-sensitivity-analysis-skill",
-      "title": "Weighted trade study and sensitivity analysis skill",
-      "kind": "skill",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/trade-study-and-sensitivity-analysis-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/trade-study-and-sensitivity-analysis-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "capex-and-opex-cloud-budget-transition-model",
-      "title": "Model CapEx to OpEx cloud budget shifts in Excel",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/capex-and-opex-cloud-budget-transition-model?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/capex-and-opex-cloud-budget-transition-model/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "cloud-modernization-payback-and-technical-debt-model",
-      "title": "Model cloud modernization payback and tech debt in Excel",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/cloud-modernization-payback-and-technical-debt-model?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/cloud-modernization-payback-and-technical-debt-model/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "cloud-vs-on-prem-tco",
-      "title": "Model 5-year SaaS vs on-premises costs in Excel",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/cloud-vs-on-prem-tco/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "enterprise-ai-investment-and-board-roi-model",
-      "title": "Build an enterprise AI investment and board ROI model",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/enterprise-ai-investment-and-board-roi-model?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/enterprise-ai-investment-and-board-roi-model/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "executive-business-case-and-cfo-approval-deck",
-      "title": "CFO investment approval and business case deck",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/executive-business-case-and-cfo-approval-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-business-case-and-cfo-approval-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "five-year-build-buy-and-ai-platform-cost-model",
-      "title": "Compare five-year build, buy and AI platform costs",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/five-year-build-buy-and-ai-platform-cost-model?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/five-year-build-buy-and-ai-platform-cost-model/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "it-lifecycle-cost-benefit-comparison-workbook",
-      "title": "Rank IT options with a lifecycle cost-benefit workbook",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/it-lifecycle-cost-benefit-comparison-workbook?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/it-lifecycle-cost-benefit-comparison-workbook/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "project-business-case-approval-document",
-      "title": "Formal project business case approval template in Word",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/project-business-case-approval-document?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/project-business-case-approval-document/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "saas-pricing-tiers-and-unit-economics-workbook",
-      "title": "Model SaaS pricing tiers and deal unit economics",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/saas-pricing-tiers-and-unit-economics-workbook?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/saas-pricing-tiers-and-unit-economics-workbook/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "three-year-saas-tco-and-roi-calculator",
-      "title": "Calculate 3-year SaaS TCO and payback in Excel",
-      "kind": "template",
-      "stage_slug": "business-case-roi",
-      "stage_name": "Business case & ROI",
-      "url": "https://noumi.ai/resources/three-year-saas-tco-and-roi-calculator?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/three-year-saas-tco-and-roi-calculator/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "buyer-win-loss-interview-and-debrief-guide",
-      "title": "Buyer win-loss interview script and Word debrief",
-      "kind": "guide",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/buyer-win-loss-interview-and-debrief-guide?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/buyer-win-loss-interview-and-debrief-guide/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "buyer-focused-competitive-intelligence-skill",
-      "title": "Buyer-focused enterprise battlecard prompt skill",
-      "kind": "skill",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/buyer-focused-competitive-intelligence-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/buyer-focused-competitive-intelligence-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "competitive-technical-profiling-and-battlecard-skill",
-      "title": "Competitor technical dossier and battlecard skill",
-      "kind": "skill",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/competitive-technical-profiling-and-battlecard-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/competitive-technical-profiling-and-battlecard-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "competitor-pricing-and-documentation-monitoring",
-      "title": "Competitor pricing and docs change diff skill",
-      "kind": "skill",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/competitor-pricing-and-documentation-monitoring?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/competitor-pricing-and-documentation-monitoring/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "quarterly-win-loss-interview-analysis-skill",
-      "title": "Win-loss interview synthesis and quarterly review skill",
-      "kind": "skill",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/quarterly-win-loss-interview-analysis-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/quarterly-win-loss-interview-analysis-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "sales-enablement-objection-library-skill",
-      "title": "Presales objection library and deal brief skill",
-      "kind": "skill",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/sales-enablement-objection-library-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/sales-enablement-objection-library-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "competitive-annual-cost-and-value-positioning",
-      "title": "Competitive effective annual cost and value XLSX",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/competitive-annual-cost-and-value-positioning?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/competitive-annual-cost-and-value-positioning/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "competitive-battlecard-and-objection-playbook",
-      "title": "Handle competitor objections with a Word battlecard",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/competitive-battlecard-and-objection-playbook?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/competitive-battlecard-and-objection-playbook/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "competitive-value-and-demo-differentiation-scorecard",
-      "title": "Competitive value and live demo Excel scorecard",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/competitive-value-and-demo-differentiation-scorecard?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/competitive-value-and-demo-differentiation-scorecard/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "head-to-head-capability-and-tco-comparison",
-      "title": "Vendor bake-off capability gate and 3-year TCO workbook",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/head-to-head-capability-and-tco-comparison?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/head-to-head-capability-and-tco-comparison/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "multi-deal-win-loss-and-competitor-dashboard",
-      "title": "Multi-deal win-loss and rival win-rate Excel workbook",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/multi-deal-win-loss-and-competitor-dashboard?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/multi-deal-win-loss-and-competitor-dashboard/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "weighted-competitor-feature-and-tco-evaluation",
-      "title": "Weighted multi-competitor feature and TCO Excel matrix",
-      "kind": "template",
-      "stage_slug": "competitive-battlecards",
-      "stage_name": "Competitive intelligence",
-      "url": "https://noumi.ai/resources/weighted-competitor-feature-and-tco-evaluation?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/weighted-competitor-feature-and-tco-evaluation/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "art-direction-for-customer-demo-interfaces",
-      "title": "Customer demo UI art direction and reference skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/art-direction-for-customer-demo-interfaces/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "clickable-customer-discovery-prototype-skill",
-      "title": "Customer discovery clickable HTML prototype skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/clickable-customer-discovery-prototype-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/clickable-customer-discovery-prototype-skill/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "executive-sales-one-pager-creation-skill",
-      "title": "Create a CFO and CIO solution one-pager with a skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/executive-sales-one-pager-creation-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-sales-one-pager-creation-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-architecture-playground-skill",
-      "title": "Architecture and ROI browser playground skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interactive-architecture-playground-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-architecture-playground-skill/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-customer-proof-of-concept-portal",
-      "title": "Customer PoC portal and exit criteria HTML skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interactive-customer-proof-of-concept-portal?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-customer-proof-of-concept-portal/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-executive-dashboard-skill",
-      "title": "Browser-based executive value dashboard AI skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interactive-executive-dashboard-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-executive-dashboard-skill/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-html-prototype-for-design-review",
-      "title": "Design review interactive HTML prototype skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interactive-html-prototype-for-design-review?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-html-prototype-for-design-review/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interactive-web-presentation-from-a-demo-storyline",
-      "title": "Interactive web presentation skill for demo storylines",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interactive-web-presentation-from-a-demo-storyline?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interactive-web-presentation-from-a-demo-storyline/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "interface-design-research-for-a-demo-prototype",
-      "title": "Demo prototype UI design research and HTML skill",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/interface-design-research-for-a-demo-prototype?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/interface-design-research-for-a-demo-prototype/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "slidev-technical-demo-presentation-skill",
-      "title": "Slidev Markdown presentation skill for technical demos",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/slidev-technical-demo-presentation-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/slidev-technical-demo-presentation-skill/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "technical-sales-objection-handling-skill",
-      "title": "Technical objection playbook skill for enterprise deals",
-      "kind": "skill",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/technical-sales-objection-handling-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/technical-sales-objection-handling-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "enterprise-solution-overview-and-value-deck",
-      "title": "Enterprise solution overview and value proposal PPTX",
-      "kind": "template",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/enterprise-solution-overview-and-value-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/enterprise-solution-overview-and-value-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "executive-demo-opening-and-value-story-deck",
-      "title": "Executive demo opening and value story PPTX pitch deck",
-      "kind": "template",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/executive-demo-opening-and-value-story-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-demo-opening-and-value-story-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "technical-demo-storyboard",
-      "title": "Build a live demo walkthrough with a PowerPoint storyboard",
-      "kind": "template",
-      "stage_slug": "demo-storytelling",
-      "stage_name": "Demo & prototypes",
-      "url": "https://noumi.ai/resources/technical-demo-storyboard?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/technical-demo-storyboard/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "account-research-brief-for-a-first-sales-call",
-      "title": "Account research skill for first sales call briefs",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/account-research-brief-for-a-first-sales-call?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/account-research-brief-for-a-first-sales-call/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "buying-committee-stakeholder-mapping-skill",
-      "title": "Stakeholder power map skill for buying committees",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/buying-committee-stakeholder-mapping-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/buying-committee-stakeholder-mapping-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "codebase-and-documentation-knowledge-graph",
-      "title": "Codebase and docs knowledge graph skill with HTML view",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/codebase-and-documentation-knowledge-graph?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/codebase-and-documentation-knowledge-graph/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "deal-signal-and-pipeline-risk-review-skill",
-      "title": "CRM deal signal and pipeline risk review skill",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/deal-signal-and-pipeline-risk-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/deal-signal-and-pipeline-risk-review-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "discovery-call-preparation-brief",
-      "title": "Discovery call prep brief skill with attendee profiles",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/discovery-call-preparation-brief?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/discovery-call-preparation-brief/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "discovery-call-summary-and-follow-up-skill",
-      "title": "Discovery call summary and MEDDPICC follow-up skill",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/discovery-call-summary-and-follow-up-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/discovery-call-summary-and-follow-up-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "enterprise-account-and-economic-buyer-research",
-      "title": "Economic buyer research and account recovery skill",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/enterprise-account-and-economic-buyer-research?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/enterprise-account-and-economic-buyer-research/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "meeting-intelligence-from-notion-notes",
-      "title": "Meeting intelligence brief skill for Notion notes",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/meeting-intelligence-from-notion-notes?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/meeting-intelligence-from-notion-notes/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "strategic-account-planning-skill",
-      "title": "Strategic account planning skill for expansion deals",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/strategic-account-planning-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/strategic-account-planning-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "technical-research-synthesis-for-notion",
-      "title": "Notion technical research synthesis skill and report",
-      "kind": "skill",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/technical-research-synthesis-for-notion?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/technical-research-synthesis-for-notion/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "evidence-graded-meddpicc-deal-audit",
-      "title": "Audit one complex deal in a MEDDPICC Excel workbook",
-      "kind": "template",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/evidence-graded-meddpicc-deal-audit?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/evidence-graded-meddpicc-deal-audit/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "multi-deal-meddpicc-pipeline-scorecard",
-      "title": "Review multi-deal risk in a MEDDPICC Excel scorecard",
-      "kind": "template",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/multi-deal-meddpicc-pipeline-scorecard?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/multi-deal-meddpicc-pipeline-scorecard/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "strategic-account-plan-and-buying-committee-map",
-      "title": "Account plan and buying committee map Excel workbook",
-      "kind": "template",
-      "stage_slug": "discovery-qualification",
-      "stage_name": "Discovery & qualification",
-      "url": "https://noumi.ai/resources/strategic-account-plan-and-buying-committee-map?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/strategic-account-plan-and-buying-committee-map/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "hybrid-cloud-integration-and-api-data-flow-diagrams",
-      "title": "Hybrid cloud and API data-flow Draw.io templates",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/hybrid-cloud-integration-and-api-data-flow-diagrams?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/hybrid-cloud-integration-and-api-data-flow-diagrams/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "microsoft-entra-sso-and-scim-provisioning-guide",
-      "title": "Microsoft Entra ID SSO and SCIM readiness guide",
-      "kind": "guide",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/microsoft-entra-sso-and-scim-provisioning-guide?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/microsoft-entra-sso-and-scim-provisioning-guide/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "zero-trust-and-vpn-migration-assessment-skill",
-      "title": "Zero Trust and legacy VPN migration assessment skill",
-      "kind": "skill",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/zero-trust-and-vpn-migration-assessment-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/zero-trust-and-vpn-migration-assessment-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-api-management-gateway-review-checklist",
-      "title": "Azure API Management gateway readiness workbook",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/azure-api-management-gateway-review-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-api-management-gateway-review-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "azure-arc-hybrid-cloud-readiness-checklist",
-      "title": "Azure Arc hybrid readiness review checklist in Excel",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/azure-arc-hybrid-cloud-readiness-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-arc-hybrid-cloud-readiness-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "azure-private-application-delivery-checklist",
-      "title": "Azure application delivery and connectivity checklist",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/azure-private-application-delivery-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-private-application-delivery-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "azure-sql-migration-readiness-checklist",
-      "title": "Azure SQL Server migration review Excel checklist",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/azure-sql-migration-readiness-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-sql-migration-readiness-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "external-api-interface-specification-template",
-      "title": "External API integration specification DOCX template",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/external-api-interface-specification-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/external-api-interface-specification-template/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "migration-cutover-and-go-live-readiness-checklist",
-      "title": "Migration cutover and go-live readiness workbook",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/migration-cutover-and-go-live-readiness-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/migration-cutover-and-go-live-readiness-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "source-to-target-data-mapping-and-etl-rules",
-      "title": "Source-to-target data mapping and ETL workbook",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/source-to-target-data-mapping-and-etl-rules?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/source-to-target-data-mapping-and-etl-rules/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "vmware-to-cloud-migration-review-checklist",
-      "title": "VMware-to-cloud migration review Excel workbook",
-      "kind": "template",
-      "stage_slug": "integration-api-migration",
-      "stage_name": "Integration & migration",
-      "url": "https://noumi.ai/resources/vmware-to-cloud-migration-review-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/vmware-to-cloud-migration-review-checklist/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "azure-ai-landing-zone-readiness-checklist",
-      "title": "Verify Azure AI landing zone readiness for a PoC",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/azure-ai-landing-zone-readiness-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-ai-landing-zone-readiness-checklist/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "azure-well-architected-technical-review-checklist",
-      "title": "Azure Well-Architected review checklist in Excel",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/azure-well-architected-technical-review-checklist?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-well-architected-technical-review-checklist/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "deal-exit-criteria-and-advancement-review",
-      "title": "PoC exit criteria and deal gap diagnosis skill",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/deal-exit-criteria-and-advancement-review?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/deal-exit-criteria-and-advancement-review/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "human-reviewed-rag-workflow-for-an-n8n-poc",
-      "title": "Plan an n8n RAG pilot workflow with human approval",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/human-reviewed-rag-workflow-for-an-n8n-poc?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/human-reviewed-rag-workflow-for-an-n8n-poc/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "mcp-server-design-for-an-integration-poc",
-      "title": "Design a scoped MCP server spec for an integration PoC",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/mcp-server-design-for-an-integration-poc?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/mcp-server-design-for-an-integration-poc/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "mutual-action-plan-from-a-target-go-live-date",
-      "title": "Back-calculate a mutual action plan with a go-live skill",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/mutual-action-plan-from-a-target-go-live-date?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/mutual-action-plan-from-a-target-go-live-date/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "n8n-integration-workflow-patterns-for-pilots",
-      "title": "Select n8n integration workflow patterns for a pilot",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/n8n-integration-workflow-patterns-for-pilots?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/n8n-integration-workflow-patterns-for-pilots/cover.webp",
-      "formats": [
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "poc-executive-readout-and-stakeholder-update",
-      "title": "Multi-audience PoC executive readout and update skill",
-      "kind": "skill",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/poc-executive-readout-and-stakeholder-update?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/poc-executive-readout-and-stakeholder-update/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "saas-pilot-and-design-partner-agreements",
-      "title": "SaaS pilot and design partner agreement templates in ZIP",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/saas-pilot-and-design-partner-agreements?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/saas-pilot-and-design-partner-agreements/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "multi-workstream-mutual-action-plan-tracker",
-      "title": "Track multi-workstream deals in an Excel MAP workbook",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/multi-workstream-mutual-action-plan-tracker?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/multi-workstream-mutual-action-plan-tracker/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "mutual-action-plan-and-close-timeline",
-      "title": "Map go-live with a mutual action plan Excel template",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/mutual-action-plan-and-close-timeline/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "poc-success-criteria",
-      "title": "Set SaaS PoC success criteria in a Word charter",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/poc-success-criteria/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "poc-technical-risk-register-and-mitigation-matrix",
-      "title": "PoC technical risk register and 5x5 matrix in Excel",
-      "kind": "template",
-      "stage_slug": "poc-pov",
-      "stage_name": "PoC & mutual plans",
-      "url": "https://noumi.ai/resources/poc-technical-risk-register-and-mitigation-matrix?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/poc-technical-risk-register-and-mitigation-matrix/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
     {
       "slug": "account-expansion-and-whitespace-planning-skill",
       "title": "Account expansion and whitespace matrix planning skill",
       "kind": "skill",
       "stage_slug": "presales-ops-qbr",
       "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/account-expansion-and-whitespace-planning-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/account-expansion-and-whitespace-planning-skill/cover.webp",
-      "formats": [
-        "md",
-        "xlsx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "confluence-and-jira-knowledge-search-skill",
-      "title": "Confluence and Jira technical answer verification skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/confluence-and-jira-knowledge-search-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/confluence-and-jira-knowledge-search-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "customer-health-review-and-qbr-preparation-skill",
-      "title": "Customer health diagnostic and QBR prep brief skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/customer-health-review-and-qbr-preparation-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/customer-health-review-and-qbr-preparation-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "customer-technical-escalation-briefing-skill",
-      "title": "P1 customer technical escalation briefing skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/customer-technical-escalation-briefing-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/customer-technical-escalation-briefing-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "customer-voice-and-executive-quote-extraction",
-      "title": "Field customer voice and verbatim quote extraction skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/customer-voice-and-executive-quote-extraction?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/customer-voice-and-executive-quote-extraction/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "executive-deal-review-and-coaching-skill",
-      "title": "Executive deal review and MEDDPICC coaching skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/executive-deal-review-and-coaching-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-deal-review-and-coaching-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "gtm-operating-cadence-and-executive-qbr-skill",
-      "title": "Presales GTM operating cadence and QBR planning skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/gtm-operating-cadence-and-executive-qbr-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/gtm-operating-cadence-and-executive-qbr-skill/cover.webp",
-      "formats": [
-        "md",
-        "pptx",
-        "zip"
-      ]
-    },
-    {
-      "slug": "notion-faq-and-decision-log-capture-skill",
-      "title": "Notion presales FAQ and ADR decision capture skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/notion-faq-and-decision-log-capture-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/notion-faq-and-decision-log-capture-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "portfolio-renewal-risk-and-retention-review-skill",
-      "title": "90-day portfolio renewal risk and retention radar skill",
-      "kind": "skill",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/portfolio-renewal-risk-and-retention-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/portfolio-renewal-risk-and-retention-review-skill/cover.webp",
       "formats": [
         "md",
         "xlsx",
@@ -1523,6 +30,8 @@
       "kind": "template",
       "stage_slug": "presales-ops-qbr",
       "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/account-health-and-champion-mapping-workbook?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/account-health-and-champion-mapping-workbook/cover.webp",
       "formats": [
@@ -1535,10 +44,28 @@
       "kind": "template",
       "stage_slug": "presales-ops-qbr",
       "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/account-renewal-risk-scorecard-and-save-playbook?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/account-renewal-risk-scorecard-and-save-playbook/cover.webp",
       "formats": [
         "docx"
+      ]
+    },
+    {
+      "slug": "account-research-brief-for-a-first-sales-call",
+      "title": "Account research skill for first sales call briefs",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/account-research-brief-for-a-first-sales-call?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/account-research-brief-for-a-first-sales-call/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
       ]
     },
     {
@@ -1547,246 +74,10 @@
       "kind": "template",
       "stage_slug": "presales-ops-qbr",
       "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/account-whitespace-and-cross-sell-priority-matrix?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/account-whitespace-and-cross-sell-priority-matrix/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "customer-quarterly-business-review-and-adoption-deck",
-      "title": "Review seat adoption by site with a PowerPoint QBR template",
-      "kind": "template",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/customer-quarterly-business-review-and-adoption-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/customer-quarterly-business-review-and-adoption-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "executive-business-review-and-value-realization-deck",
-      "title": "EBR and verified value realization slide deck",
-      "kind": "template",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/executive-business-review-and-value-realization-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/executive-business-review-and-value-realization-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "presales-and-customer-retention-operations-review",
-      "title": "Presales and CS retention operations review deck",
-      "kind": "template",
-      "stage_slug": "presales-ops-qbr",
-      "stage_name": "Presales ops & QBR",
-      "url": "https://noumi.ai/resources/presales-and-customer-retention-operations-review?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/presales-and-customer-retention-operations-review/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "azure-and-aks-production-readiness-checklists",
-      "title": "Azure and AKS production readiness checklists in Excel",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/azure-and-aks-production-readiness-checklists?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/azure-and-aks-production-readiness-checklists/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "commercial-proposal-drafting-from-discovery-notes",
-      "title": "Commercial and technical proposal drafting skill",
-      "kind": "skill",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/commercial-proposal-drafting-from-discovery-notes?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/commercial-proposal-drafting-from-discovery-notes/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "nda-triage-and-redline-review-skill",
-      "title": "Mutual NDA triage and redline brief skill",
-      "kind": "skill",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/nda-triage-and-redline-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/nda-triage-and-redline-review-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "saas-master-service-agreement-review-skill",
-      "title": "Enterprise SaaS MSA clause risk review skill",
-      "kind": "skill",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/saas-master-service-agreement-review-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/saas-master-service-agreement-review-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "saas-service-level-agreement-template",
-      "title": "Enterprise SaaS service level agreement template",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/saas-service-level-agreement-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/saas-service-level-agreement-template/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "sales-to-customer-success-onboarding-handoff-skill",
-      "title": "Sales-to-CS enterprise onboarding handoff skill",
-      "kind": "skill",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/sales-to-customer-success-onboarding-handoff-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/sales-to-customer-success-onboarding-handoff-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "services-agreement-sow-and-mutual-nda-pack",
-      "title": "B2B services agreement, SOW and mutual NDA pack",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/services-agreement-sow-and-mutual-nda-pack?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/services-agreement-sow-and-mutual-nda-pack/cover.webp",
-      "formats": [
-        "zip"
-      ]
-    },
-    {
-      "slug": "word-statement-of-work-redlining-skill",
-      "title": "Statement of work redlining skill with tracked changes",
-      "kind": "skill",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/word-statement-of-work-redlining-skill?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/word-statement-of-work-redlining-skill/cover.webp",
-      "formats": [
-        "docx",
-        "md",
-        "zip"
-      ]
-    },
-    {
-      "slug": "customer-reference-and-past-performance-brief",
-      "title": "Past performance and customer reference brief in Word",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/customer-reference-and-past-performance-brief?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/customer-reference-and-past-performance-brief/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "deliverable-expectations-and-acceptance-criteria",
-      "title": "Deliverable expectations and sign-off criteria template",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/deliverable-expectations-and-acceptance-criteria?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/deliverable-expectations-and-acceptance-criteria/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "delivery-raci-and-phase-schedule-workbook",
-      "title": "Delivery RACI matrix and phase schedule in Excel",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/delivery-raci-and-phase-schedule-workbook?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/delivery-raci-and-phase-schedule-workbook/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "presales-implementation-handoff",
-      "title": "Presales to implementation handoff template in Word",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/presales-implementation-handoff?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/presales-implementation-handoff/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "software-implementation-kickoff-roadmap-deck",
-      "title": "Software implementation kickoff roadmap deck in PPTX",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/software-implementation-kickoff-roadmap-deck?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/software-implementation-kickoff-roadmap-deck/cover.webp",
-      "formats": [
-        "pptx"
-      ]
-    },
-    {
-      "slug": "software-implementation-statement-of-work",
-      "title": "Enterprise software implementation SOW template",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/software-implementation-statement-of-work?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/software-implementation-statement-of-work/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "systems-implementation-and-onboarding-plan",
-      "title": "Enterprise systems implementation plan in Word",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/systems-implementation-and-onboarding-plan?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/systems-implementation-and-onboarding-plan/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "user-acceptance-test-plan-and-sign-off-workbook",
-      "title": "UAT test plan and go-live sign-off workbook in Excel",
-      "kind": "template",
-      "stage_slug": "proposal-sow-handoff",
-      "stage_name": "Proposal, SOW & handoff",
-      "url": "https://noumi.ai/resources/user-acceptance-test-plan-and-sign-off-workbook?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/user-acceptance-test-plan-and-sign-off-workbook/cover.webp",
       "formats": [
         "xlsx"
       ]
@@ -1797,6 +88,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/ai-impact-assessment-evidence-review-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/ai-impact-assessment-evidence-review-skill/cover.webp",
       "formats": [
@@ -1811,9 +104,766 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Microsoft",
+      "license": "MIT",
       "url": "https://noumi.ai/resources/ai-security-review-checklist?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/ai-security-review-checklist/cover.webp",
       "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "architecture-threat-model-and-data-flow-review",
+      "title": "STRIDE threat model and data-flow review skill",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "OpenAI",
+      "license": "MIT / Apache-2.0",
+      "url": "https://noumi.ai/resources/architecture-threat-model-and-data-flow-review?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/architecture-threat-model-and-data-flow-review/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "art-direction-for-customer-demo-interfaces",
+      "title": "Customer demo UI art direction and reference skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Nutlope",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/art-direction-for-customer-demo-interfaces/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "auto-routed-architecture-diagrams-in-draw-io",
+      "title": "Create auto-routed Draw.io architecture and ER diagrams",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Agents365-ai",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/auto-routed-architecture-diagrams-in-draw-io?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/auto-routed-architecture-diagrams-in-draw-io/cover.webp",
+      "formats": [
+        "drawio",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "aws-architecture-diagrams-in-draw-io",
+      "title": "Build editable AWS architecture diagrams in draw.io",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "AWS Labs",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/aws-architecture-diagrams-in-draw-io/cover.webp",
+      "formats": [
+        "drawio",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "aws-infrastructure-diagrams-from-yaml",
+      "title": "Model AWS network topologies with YAML diagram files",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "AWS Labs",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/aws-infrastructure-diagrams-from-yaml?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/aws-infrastructure-diagrams-from-yaml/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "aws-private-vpc-generative-ai-architecture",
+      "title": "AWS private VPC diagrams for GenAI design",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "AWS Samples",
+      "license": "MIT-0",
+      "url": "https://noumi.ai/resources/aws-private-vpc-generative-ai-architecture?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/aws-private-vpc-generative-ai-architecture/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "aws-threat-composer-model-for-a-genai-chatbot",
+      "title": "AWS Threat Composer files for a GenAI chatbot",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "AWS Labs",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/aws-threat-composer-model-for-a-genai-chatbot?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/aws-threat-composer-model-for-a-genai-chatbot/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-ai-landing-zone-readiness-checklist",
+      "title": "Verify Azure AI landing zone readiness for a PoC",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-ai-landing-zone-readiness-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-ai-landing-zone-readiness-checklist/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-and-ai-workload-cost-analysis-skill",
+      "title": "Analyze Azure and AI workload spend with a FinOps skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-and-ai-workload-cost-analysis-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-and-ai-workload-cost-analysis-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-and-aks-production-readiness-checklists",
+      "title": "Azure and AKS production readiness checklists in Excel",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-and-aks-production-readiness-checklists?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-and-aks-production-readiness-checklists/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-api-management-gateway-review-checklist",
+      "title": "Azure API Management gateway readiness workbook",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-api-management-gateway-review-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-api-management-gateway-review-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "azure-arc-hybrid-cloud-readiness-checklist",
+      "title": "Azure Arc hybrid readiness review checklist in Excel",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft FastTrack / Azure",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-arc-hybrid-cloud-readiness-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-arc-hybrid-cloud-readiness-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "azure-architecture-cost-and-tco-estimation-skill",
+      "title": "Azure architecture cost and 3-year TCO skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-architecture-cost-and-tco-estimation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-architecture-cost-and-tco-estimation-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-commitment-savings-and-tco-review-skill",
+      "title": "Review Azure RI and savings plan TCO with a FinOps skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-commitment-savings-and-tco-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-commitment-savings-and-tco-review-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-enterprise-infrastructure-planning-skill",
+      "title": "Plan Azure landing zones and CIDR sizing for enterprise",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-enterprise-infrastructure-planning-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-enterprise-infrastructure-planning-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-finops-cost-optimization-checklist",
+      "title": "Review cloud waste with an Azure FinOps cost checklist",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-finops-cost-optimization-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-finops-cost-optimization-checklist/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-landing-zone-architecture-review-checklist",
+      "title": "Azure landing zone architecture assessment workbook",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-landing-zone-architecture-review-checklist/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-multi-tenant-saas-architecture-checklist",
+      "title": "Azure multi-tenant SaaS architecture review workbook",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-multi-tenant-saas-architecture-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-multi-tenant-saas-architecture-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "azure-private-application-delivery-checklist",
+      "title": "Azure application delivery and connectivity checklist",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft FastTrack / Azure",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-private-application-delivery-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-private-application-delivery-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "azure-resource-topology-and-mermaid-diagrams",
+      "title": "Turn Azure resource inventories into Mermaid topologies",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-resource-topology-and-mermaid-diagrams?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-resource-topology-and-mermaid-diagrams/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-retrieval-augmented-generation-blueprint",
+      "title": "Azure RAG architecture and ingestion diagrams",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Microsoft Azure",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-retrieval-augmented-generation-blueprint?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-retrieval-augmented-generation-blueprint/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "azure-sql-migration-readiness-checklist",
+      "title": "Azure SQL Server migration review Excel checklist",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft FastTrack / Azure",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-sql-migration-readiness-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-sql-migration-readiness-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "azure-well-architected-technical-review-checklist",
+      "title": "Azure Well-Architected review checklist in Excel",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Microsoft",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/azure-well-architected-technical-review-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/azure-well-architected-technical-review-checklist/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "buyer-focused-competitive-intelligence-skill",
+      "title": "Buyer-focused enterprise battlecard prompt skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/buyer-focused-competitive-intelligence-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/buyer-focused-competitive-intelligence-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "buyer-win-loss-interview-and-debrief-guide",
+      "title": "Buyer win-loss interview script and Word debrief",
+      "kind": "guide",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/buyer-win-loss-interview-and-debrief-guide?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/buyer-win-loss-interview-and-debrief-guide/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "buying-committee-stakeholder-mapping-skill",
+      "title": "Stakeholder power map skill for buying committees",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/buying-committee-stakeholder-mapping-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/buying-committee-stakeholder-mapping-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "c4-architecture-diagram-templates-for-plantuml",
+      "title": "Model multi-level systems with C4 PlantUML templates",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "C4-PlantUML",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/c4-architecture-diagram-templates-for-plantuml/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "capex-and-opex-cloud-budget-transition-model",
+      "title": "Model CapEx to OpEx cloud budget shifts in Excel",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/capex-and-opex-cloud-budget-transition-model?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/capex-and-opex-cloud-budget-transition-model/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "clickable-customer-discovery-prototype-skill",
+      "title": "Customer discovery clickable HTML prototype skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "AWS Samples",
+      "license": "MIT-0",
+      "url": "https://noumi.ai/resources/clickable-customer-discovery-prototype-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/clickable-customer-discovery-prototype-skill/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "cloud-modernization-payback-and-technical-debt-model",
+      "title": "Model cloud modernization payback and tech debt in Excel",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/cloud-modernization-payback-and-technical-debt-model?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/cloud-modernization-payback-and-technical-debt-model/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "cloud-vs-on-prem-tco",
+      "title": "Model 5-year SaaS vs on-premises costs in Excel",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/cloud-vs-on-prem-tco/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "codebase-and-documentation-knowledge-graph",
+      "title": "Codebase and docs knowledge graph skill with HTML view",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Graphify Labs",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/codebase-and-documentation-knowledge-graph?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/codebase-and-documentation-knowledge-graph/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "commercial-proposal-drafting-from-discovery-notes",
+      "title": "Commercial and technical proposal drafting skill",
+      "kind": "skill",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/commercial-proposal-drafting-from-discovery-notes?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/commercial-proposal-drafting-from-discovery-notes/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "competitive-annual-cost-and-value-positioning",
+      "title": "Competitive effective annual cost and value XLSX",
+      "kind": "template",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/competitive-annual-cost-and-value-positioning?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/competitive-annual-cost-and-value-positioning/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "competitive-battlecard-and-objection-playbook",
+      "title": "Handle competitor objections with a Word battlecard",
+      "kind": "template",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/competitive-battlecard-and-objection-playbook?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/competitive-battlecard-and-objection-playbook/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "competitive-technical-profiling-and-battlecard-skill",
+      "title": "Competitor technical dossier and battlecard skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Corey Haines",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/competitive-technical-profiling-and-battlecard-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/competitive-technical-profiling-and-battlecard-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "competitive-value-and-demo-differentiation-scorecard",
+      "title": "Competitive value and live demo Excel scorecard",
+      "kind": "template",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/competitive-value-and-demo-differentiation-scorecard?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/competitive-value-and-demo-differentiation-scorecard/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "competitor-pricing-and-documentation-monitoring",
+      "title": "Competitor pricing and docs change diff skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Firecrawl",
+      "license": "ISC",
+      "url": "https://noumi.ai/resources/competitor-pricing-and-documentation-monitoring?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/competitor-pricing-and-documentation-monitoring/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "confluence-and-jira-knowledge-search-skill",
+      "title": "Confluence and Jira technical answer verification skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Atlassian",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/confluence-and-jira-knowledge-search-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/confluence-and-jira-knowledge-search-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "customer-health-review-and-qbr-preparation-skill",
+      "title": "Customer health diagnostic and QBR prep brief skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/customer-health-review-and-qbr-preparation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/customer-health-review-and-qbr-preparation-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "customer-quarterly-business-review-and-adoption-deck",
+      "title": "Review seat adoption by site with a PowerPoint QBR template",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/customer-quarterly-business-review-and-adoption-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/customer-quarterly-business-review-and-adoption-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "customer-reference-and-past-performance-brief",
+      "title": "Past performance and customer reference brief in Word",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/customer-reference-and-past-performance-brief?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/customer-reference-and-past-performance-brief/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "customer-technical-escalation-briefing-skill",
+      "title": "P1 customer technical escalation briefing skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/customer-technical-escalation-briefing-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/customer-technical-escalation-briefing-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "customer-voice-and-executive-quote-extraction",
+      "title": "Field customer voice and verbatim quote extraction skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/customer-voice-and-executive-quote-extraction?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/customer-voice-and-executive-quote-extraction/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "deal-exit-criteria-and-advancement-review",
+      "title": "PoC exit criteria and deal gap diagnosis skill",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/deal-exit-criteria-and-advancement-review?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/deal-exit-criteria-and-advancement-review/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "deal-signal-and-pipeline-risk-review-skill",
+      "title": "CRM deal signal and pipeline risk review skill",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/deal-signal-and-pipeline-risk-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/deal-signal-and-pipeline-risk-review-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "deliverable-expectations-and-acceptance-criteria",
+      "title": "Deliverable expectations and sign-off criteria template",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/deliverable-expectations-and-acceptance-criteria?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/deliverable-expectations-and-acceptance-criteria/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "delivery-raci-and-phase-schedule-workbook",
+      "title": "Delivery RACI matrix and phase schedule in Excel",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/delivery-raci-and-phase-schedule-workbook?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/delivery-raci-and-phase-schedule-workbook/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "discovery-call-preparation-brief",
+      "title": "Discovery call prep brief skill with attendee profiles",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/discovery-call-preparation-brief?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/discovery-call-preparation-brief/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "discovery-call-summary-and-follow-up-skill",
+      "title": "Discovery call summary and MEDDPICC follow-up skill",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/discovery-call-summary-and-follow-up-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/discovery-call-summary-and-follow-up-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
         "zip"
       ]
     },
@@ -1823,6 +873,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/dpa-review-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/dpa-review-skill/cover.webp",
       "formats": [
@@ -1832,11 +884,73 @@
       ]
     },
     {
+      "slug": "draw-io-diagram-creation-with-an-mcp-workspace",
+      "title": "Build editable Draw.io diagrams in an MCP workspace",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "JGraph / draw.io",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/draw-io-diagram-creation-with-an-mcp-workspace?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/draw-io-diagram-creation-with-an-mcp-workspace/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "editorial-diagram-design-for-technical-briefings",
+      "title": "Editorial diagram design skill for technical briefings",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Cathryn Lavery",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/editorial-diagram-design-for-technical-briefings?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/editorial-diagram-design-for-technical-briefings/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "enterprise-account-and-economic-buyer-research",
+      "title": "Economic buyer research and account recovery skill",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "GitHub / Awesome Copilot",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/enterprise-account-and-economic-buyer-research?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/enterprise-account-and-economic-buyer-research/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "enterprise-ai-investment-and-board-roi-model",
+      "title": "Build an enterprise AI investment and board ROI model",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/enterprise-ai-investment-and-board-roi-model?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/enterprise-ai-investment-and-board-roi-model/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "enterprise-compliance-evidence-mapping-skill",
       "title": "Regulatory compliance evidence mapping skill",
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/enterprise-compliance-evidence-mapping-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/enterprise-compliance-evidence-mapping-skill/cover.webp",
       "formats": [
@@ -1851,6 +965,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "LF AI & Data / IBM Docling",
+      "license": "MIT",
       "url": "https://noumi.ai/resources/enterprise-document-extraction-with-docling?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/enterprise-document-extraction-with-docling/cover.webp",
       "formats": [
@@ -1859,15 +975,195 @@
       ]
     },
     {
+      "slug": "enterprise-it-and-cloud-rfp-response-template",
+      "title": "Enterprise IT and cloud RFP response Word template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/enterprise-it-and-cloud-rfp-response-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/enterprise-it-and-cloud-rfp-response-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "enterprise-solution-overview-and-value-deck",
+      "title": "Enterprise solution overview and value proposal PPTX",
+      "kind": "template",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/enterprise-solution-overview-and-value-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/enterprise-solution-overview-and-value-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
       "slug": "eu-standard-contractual-clauses-and-q-a-pack",
       "title": "EU Standard Contractual Clauses and official Q&A pack",
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "European Commission",
+      "license": "EU Official Legal Act (Open Reuse)",
       "url": "https://noumi.ai/resources/eu-standard-contractual-clauses-and-q-a-pack?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/eu-standard-contractual-clauses-and-q-a-pack/cover.webp",
       "formats": [
+        "docx",
         "zip"
+      ]
+    },
+    {
+      "slug": "evidence-graded-meddpicc-deal-audit",
+      "title": "Audit one complex deal in a MEDDPICC Excel workbook",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/evidence-graded-meddpicc-deal-audit?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/evidence-graded-meddpicc-deal-audit/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "excalidraw-software-architecture-pattern-libraries",
+      "title": "Sketch system designs with Excalidraw pattern libraries",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Excalidraw",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/excalidraw-software-architecture-pattern-libraries?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/excalidraw-software-architecture-pattern-libraries/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "executive-business-case-and-cfo-approval-deck",
+      "title": "CFO investment approval and business case deck",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/executive-business-case-and-cfo-approval-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-business-case-and-cfo-approval-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "executive-business-case-presentation-skill",
+      "title": "Build an executive business case deck with an AI skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/executive-business-case-presentation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-business-case-presentation-skill/cover.webp",
+      "formats": [
+        "md",
+        "pptx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "executive-business-review-and-value-realization-deck",
+      "title": "EBR and verified value realization slide deck",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/executive-business-review-and-value-realization-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-business-review-and-value-realization-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "executive-deal-review-and-coaching-skill",
+      "title": "Executive deal review and MEDDPICC coaching skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/executive-deal-review-and-coaching-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-deal-review-and-coaching-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "executive-demo-opening-and-value-story-deck",
+      "title": "Executive demo opening and value story PPTX pitch deck",
+      "kind": "template",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/executive-demo-opening-and-value-story-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-demo-opening-and-value-story-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "executive-sales-one-pager-creation-skill",
+      "title": "Create a CFO and CIO solution one-pager with a skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/executive-sales-one-pager-creation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-sales-one-pager-creation-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "executive-summary-writing-and-revision-skill",
+      "title": "Revise deal briefs with an executive summary skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Siqi Chen / blader",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/executive-summary-writing-and-revision-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/executive-summary-writing-and-revision-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "external-api-interface-specification-template",
+      "title": "External API integration specification DOCX template",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/external-api-interface-specification-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/external-api-interface-specification-template/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -1876,10 +1172,27 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "U.S. General Services Administration / FedRAMP",
+      "license": "U.S. Federal Public Domain",
       "url": "https://noumi.ai/resources/fedramp-responsibility-matrix-and-ssp-templates?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/fedramp-responsibility-matrix-and-ssp-templates/cover.webp",
       "formats": [
+        "xlsx",
         "zip"
+      ]
+    },
+    {
+      "slug": "five-year-build-buy-and-ai-platform-cost-model",
+      "title": "Compare five-year build, buy and AI platform costs",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/five-year-build-buy-and-ai-platform-cost-model?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/five-year-build-buy-and-ai-platform-cost-model/cover.webp",
+      "formats": [
+        "xlsx"
       ]
     },
     {
@@ -1888,9 +1201,12 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Common Paper",
+      "license": "CC BY 4.0",
       "url": "https://noumi.ai/resources/gdpr-data-processing-agreement?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/gdpr-data-processing-agreement/cover.webp",
       "formats": [
+        "docx",
         "zip"
       ]
     },
@@ -1900,10 +1216,75 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Sprinto",
+      "license": "MIT",
       "url": "https://noumi.ai/resources/gdpr-subprocessor-register-and-notice-templates?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/gdpr-subprocessor-register-and-notice-templates/cover.webp",
       "formats": [
+        "docx",
         "zip"
+      ]
+    },
+    {
+      "slug": "google-cloud-security-architecture-review-skill",
+      "title": "Google Cloud Well-Architected security review skill",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Google",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/google-cloud-security-architecture-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/google-cloud-security-architecture-review-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "google-cloud-solution-architecture-review-skill",
+      "title": "Draft GCP architecture briefs with trade-off analysis",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Google",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/google-cloud-solution-architecture-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/google-cloud-solution-architecture-review-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "gtm-operating-cadence-and-executive-qbr-skill",
+      "title": "Presales GTM operating cadence and QBR planning skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "GitHub",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/gtm-operating-cadence-and-executive-qbr-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/gtm-operating-cadence-and-executive-qbr-skill/cover.webp",
+      "formats": [
+        "md",
+        "pptx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "head-to-head-capability-and-tco-comparison",
+      "title": "Vendor bake-off capability gate and 3-year TCO workbook",
+      "kind": "template",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/head-to-head-capability-and-tco-comparison?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/head-to-head-capability-and-tco-comparison/cover.webp",
+      "formats": [
+        "xlsx"
       ]
     },
     {
@@ -1912,10 +1293,665 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Common Paper",
+      "license": "CC BY 4.0",
       "url": "https://noumi.ai/resources/hipaa-business-associate-agreement-template?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/hipaa-business-associate-agreement-template/cover.webp",
       "formats": [
+        "docx",
         "zip"
+      ]
+    },
+    {
+      "slug": "html-visual-explanations-for-system-workflows",
+      "title": "Build interactive HTML replays for technical workflows",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Nico Bailon",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/html-visual-explanations-for-system-workflows?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/html-visual-explanations-for-system-workflows/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "human-reviewed-rag-workflow-for-an-n8n-poc",
+      "title": "Plan an n8n RAG pilot workflow with human approval",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Romuald Czlonkowski",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/human-reviewed-rag-workflow-for-an-n8n-poc?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/human-reviewed-rag-workflow-for-an-n8n-poc/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "hybrid-cloud-integration-and-api-data-flow-diagrams",
+      "title": "Hybrid cloud and API data-flow Draw.io templates",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "JGraph / draw.io",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/hybrid-cloud-integration-and-api-data-flow-diagrams?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/hybrid-cloud-integration-and-api-data-flow-diagrams/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-architecture-diagramming-with-archify",
+      "title": "Interactive architecture diagram skill with Archify",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Archify",
+      "license": "Apache-2.0 / MIT",
+      "url": "https://noumi.ai/resources/interactive-architecture-diagramming-with-archify?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-architecture-diagramming-with-archify/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-architecture-playground-skill",
+      "title": "Architecture and ROI browser playground skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/interactive-architecture-playground-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-architecture-playground-skill/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-customer-proof-of-concept-portal",
+      "title": "Customer PoC portal and exit criteria HTML skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/interactive-customer-proof-of-concept-portal?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-customer-proof-of-concept-portal/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-executive-dashboard-skill",
+      "title": "Browser-based executive value dashboard AI skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/interactive-executive-dashboard-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-executive-dashboard-skill/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-html-prototype-for-design-review",
+      "title": "Design review interactive HTML prototype skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Plannotator",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/interactive-html-prototype-for-design-review?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-html-prototype-for-design-review/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interactive-web-presentation-from-a-demo-storyline",
+      "title": "Interactive web presentation skill for demo storylines",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Zara Zhang",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/interactive-web-presentation-from-a-demo-storyline?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interactive-web-presentation-from-a-demo-storyline/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "interface-design-research-for-a-demo-prototype",
+      "title": "Demo prototype UI design research and HTML skill",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "NextLevelBuilder",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/interface-design-research-for-a-demo-prototype?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/interface-design-research-for-a-demo-prototype/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "iso-27001-gdpr-and-eu-ai-act-control-mapping",
+      "title": "ISO 27001, GDPR and EU AI Act control matrix workbook",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/iso-27001-gdpr-and-eu-ai-act-control-mapping?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/iso-27001-gdpr-and-eu-ai-act-control-mapping/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "it-lifecycle-cost-benefit-comparison-workbook",
+      "title": "Rank IT options with a lifecycle cost-benefit workbook",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/it-lifecycle-cost-benefit-comparison-workbook?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/it-lifecycle-cost-benefit-comparison-workbook/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "it-request-for-quotation-pricing-schedule",
+      "title": "Enterprise IT RFQ pricing schedule and option comparison",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/it-request-for-quotation-pricing-schedule?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/it-request-for-quotation-pricing-schedule/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "kubernetes-architecture-icons-and-visio-stencil",
+      "title": "Build cluster diagrams with Kubernetes Visio stencils",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Kubernetes / CNCF",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/kubernetes-architecture-icons-and-visio-stencil?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/kubernetes-architecture-icons-and-visio-stencil/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "live-excalidraw-architecture-workshop-canvas",
+      "title": "Draft an Excalidraw workshop architecture canvas",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "yctimlin",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/live-excalidraw-architecture-workshop-canvas?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/live-excalidraw-architecture-workshop-canvas/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "markdown-architectural-decision-record-template",
+      "title": "Document technical trade-offs with MADR templates",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "MADR",
+      "license": "MIT / CC0-1.0",
+      "url": "https://noumi.ai/resources/markdown-architectural-decision-record-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/markdown-architectural-decision-record-template/cover.webp",
+      "formats": [
+        "docx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "mcp-server-design-for-an-integration-poc",
+      "title": "Design a scoped MCP server spec for an integration PoC",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/mcp-server-design-for-an-integration-poc?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/mcp-server-design-for-an-integration-poc/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "meeting-intelligence-from-notion-notes",
+      "title": "Meeting intelligence brief skill for Notion notes",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "OpenAI / Notion",
+      "license": "MIT / Apache-2.0",
+      "url": "https://noumi.ai/resources/meeting-intelligence-from-notion-notes?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/meeting-intelligence-from-notion-notes/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "mermaid-architecture-and-c4-diagram-templates",
+      "title": "Author cloud and C4 views with Mermaid templates",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Mermaid",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/mermaid-architecture-and-c4-diagram-templates?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/mermaid-architecture-and-c4-diagram-templates/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "microsoft-entra-sso-and-scim-provisioning-guide",
+      "title": "Microsoft Entra ID SSO and SCIM readiness guide",
+      "kind": "guide",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft",
+      "license": "MIT / CC BY 4.0",
+      "url": "https://noumi.ai/resources/microsoft-entra-sso-and-scim-provisioning-guide?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/microsoft-entra-sso-and-scim-provisioning-guide/cover.webp",
+      "formats": [
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "migration-cutover-and-go-live-readiness-checklist",
+      "title": "Migration cutover and go-live readiness workbook",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/migration-cutover-and-go-live-readiness-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/migration-cutover-and-go-live-readiness-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "multi-deal-meddpicc-pipeline-scorecard",
+      "title": "Review multi-deal risk in a MEDDPICC Excel scorecard",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/multi-deal-meddpicc-pipeline-scorecard?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/multi-deal-meddpicc-pipeline-scorecard/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "multi-deal-win-loss-and-competitor-dashboard",
+      "title": "Multi-deal win-loss and rival win-rate Excel workbook",
+      "kind": "template",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/multi-deal-win-loss-and-competitor-dashboard?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/multi-deal-win-loss-and-competitor-dashboard/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "multi-domain-saas-rfp-requirements-matrix",
+      "title": "Multi-domain SaaS RFP requirements and effort matrix",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/multi-domain-saas-rfp-requirements-matrix?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/multi-domain-saas-rfp-requirements-matrix/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "multi-workstream-mutual-action-plan-tracker",
+      "title": "Track multi-workstream deals in an Excel MAP workbook",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/multi-workstream-mutual-action-plan-tracker?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/multi-workstream-mutual-action-plan-tracker/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "mutual-action-plan-and-close-timeline",
+      "title": "Map go-live with a mutual action plan Excel template",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/mutual-action-plan-and-close-timeline/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "mutual-action-plan-from-a-target-go-live-date",
+      "title": "Back-calculate a mutual action plan with a go-live skill",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/mutual-action-plan-from-a-target-go-live-date?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/mutual-action-plan-from-a-target-go-live-date/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "n8n-integration-workflow-patterns-for-pilots",
+      "title": "Select n8n integration workflow patterns for a pilot",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Romuald Czlonkowski",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/n8n-integration-workflow-patterns-for-pilots?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/n8n-integration-workflow-patterns-for-pilots/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "nda-triage-and-redline-review-skill",
+      "title": "Mutual NDA triage and redline brief skill",
+      "kind": "skill",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/nda-triage-and-redline-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/nda-triage-and-redline-review-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "nist-ai-600-1-generative-ai-profile",
+      "title": "Scope generative AI controls with NIST AI 600-1 PDF",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "NIST",
+      "license": "U.S. Federal Public Domain",
+      "url": "https://noumi.ai/resources/nist-ai-600-1-generative-ai-profile?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/nist-ai-600-1-generative-ai-profile/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "notion-faq-and-decision-log-capture-skill",
+      "title": "Notion presales FAQ and ADR decision capture skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "OpenAI",
+      "license": "MIT / Apache-2.0",
+      "url": "https://noumi.ai/resources/notion-faq-and-decision-log-capture-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/notion-faq-and-decision-log-capture-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "owasp-threat-dragon-stride-model-examples",
+      "title": "OWASP Threat Dragon v2 STRIDE JSON model files",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "OWASP",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/owasp-threat-dragon-stride-model-examples?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/owasp-threat-dragon-stride-model-examples/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "poc-executive-readout-and-stakeholder-update",
+      "title": "Multi-audience PoC executive readout and update skill",
+      "kind": "skill",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/poc-executive-readout-and-stakeholder-update?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/poc-executive-readout-and-stakeholder-update/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "poc-success-criteria",
+      "title": "Set SaaS PoC success criteria in a Word charter",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/poc-success-criteria/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "poc-technical-risk-register-and-mitigation-matrix",
+      "title": "PoC technical risk register and 5x5 matrix in Excel",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/poc-technical-risk-register-and-mitigation-matrix?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/poc-technical-risk-register-and-mitigation-matrix/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "portfolio-renewal-risk-and-retention-review-skill",
+      "title": "90-day portfolio renewal risk and retention radar skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/portfolio-renewal-risk-and-retention-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/portfolio-renewal-risk-and-retention-review-skill/cover.webp",
+      "formats": [
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "presales-and-customer-retention-operations-review",
+      "title": "Presales and CS retention operations review deck",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/presales-and-customer-retention-operations-review?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/presales-and-customer-retention-operations-review/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "presales-implementation-handoff",
+      "title": "Presales to implementation handoff template in Word",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/presales-implementation-handoff?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/presales-implementation-handoff/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-business-case-approval-document",
+      "title": "Formal project business case approval template in Word",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-business-case-approval-document?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-business-case-approval-document/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "publish-mermaid-architecture-diagrams-in-word",
+      "title": "Export Mermaid architecture briefs to Word documents",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "GitHub",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/publish-mermaid-architecture-diagrams-in-word?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/publish-mermaid-architecture-diagrams-in-word/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "python-cloud-architecture-diagram-recipes",
+      "title": "Generate cloud topologies with Python diagram recipes",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "mingrammer / Diagrams",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/python-cloud-architecture-diagram-recipes?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/python-cloud-architecture-diagram-recipes/cover.webp",
+      "formats": [
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "quarterly-win-loss-interview-analysis-skill",
+      "title": "Win-loss interview synthesis and quarterly review skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/quarterly-win-loss-interview-analysis-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/quarterly-win-loss-interview-analysis-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "rfi-response-workbook-and-clarification-log",
+      "title": "Enterprise RFI response tracker and clarification log",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfi-response-workbook-and-clarification-log?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfi-response-workbook-and-clarification-log/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "rfp-bid-no-bid",
+      "title": "RFP bid/no-bid pursuit qualification scorecard in Word",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-bid-no-bid?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-bid-no-bid/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -1924,6 +1960,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/rfp-compliance-matrix-excel-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/rfp-compliance-matrix-excel-skill/cover.webp",
       "formats": [
@@ -1933,15 +1971,167 @@
       ]
     },
     {
+      "slug": "rfp-compliance-matrix-template",
+      "title": "RFP compliance matrix template in Excel with 24 sample rows",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-compliance-matrix-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-compliance-matrix-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "rfp-evidence-planning-and-response-drafting-skill",
       "title": "RFP compliance matrix and executive response AI skill",
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/rfp-evidence-planning-and-response-drafting-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/rfp-evidence-planning-and-response-drafting-skill/cover.webp",
       "formats": [
         "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "saas-master-service-agreement-review-skill",
+      "title": "Enterprise SaaS MSA clause risk review skill",
+      "kind": "skill",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/saas-master-service-agreement-review-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/saas-master-service-agreement-review-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "saas-pilot-and-design-partner-agreements",
+      "title": "SaaS pilot and design partner agreement templates in ZIP",
+      "kind": "template",
+      "stage_slug": "poc-pov",
+      "stage_name": "PoC & mutual plans",
+      "author": "Common Paper",
+      "license": "CC BY 4.0",
+      "url": "https://noumi.ai/resources/saas-pilot-and-design-partner-agreements?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/saas-pilot-and-design-partner-agreements/cover.webp",
+      "formats": [
+        "docx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "saas-pricing-tiers-and-unit-economics-workbook",
+      "title": "Model SaaS pricing tiers and deal unit economics",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/saas-pricing-tiers-and-unit-economics-workbook?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/saas-pricing-tiers-and-unit-economics-workbook/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "saas-service-level-agreement-template",
+      "title": "Enterprise SaaS service level agreement template",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Common Paper",
+      "license": "CC BY 4.0",
+      "url": "https://noumi.ai/resources/saas-service-level-agreement-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/saas-service-level-agreement-template/cover.webp",
+      "formats": [
+        "docx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "sales-enablement-objection-library-skill",
+      "title": "Presales objection library and deal brief skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Corey Haines",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/sales-enablement-objection-library-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/sales-enablement-objection-library-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "sales-to-customer-success-onboarding-handoff-skill",
+      "title": "Sales-to-CS enterprise onboarding handoff skill",
+      "kind": "skill",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "GitHub / Awesome Copilot",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/sales-to-customer-success-onboarding-handoff-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/sales-to-customer-success-onboarding-handoff-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "security-questionnaire-template",
+      "title": "Answer customer security questionnaires in Excel",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/security-questionnaire-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/security-questionnaire-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "services-agreement-sow-and-mutual-nda-pack",
+      "title": "B2B services agreement, SOW and mutual NDA pack",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Common Paper",
+      "license": "CC BY 4.0",
+      "url": "https://noumi.ai/resources/services-agreement-sow-and-mutual-nda-pack?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/services-agreement-sow-and-mutual-nda-pack/cover.webp",
+      "formats": [
+        "docx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "slidev-technical-demo-presentation-skill",
+      "title": "Slidev Markdown presentation skill for technical demos",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Slidev",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/slidev-technical-demo-presentation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/slidev-technical-demo-presentation-skill/cover.webp",
+      "formats": [
         "md",
         "zip"
       ]
@@ -1952,10 +2142,234 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "strongDM",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/soc-2-and-iso-27001-security-policy-templates?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/soc-2-and-iso-27001-security-policy-templates/cover.webp",
       "formats": [
+        "docx",
         "zip"
+      ]
+    },
+    {
+      "slug": "software-implementation-kickoff-roadmap-deck",
+      "title": "Software implementation kickoff roadmap deck in PPTX",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-implementation-kickoff-roadmap-deck?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-implementation-kickoff-roadmap-deck/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "software-implementation-statement-of-work",
+      "title": "Enterprise software implementation SOW template",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-implementation-statement-of-work?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-implementation-statement-of-work/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "source-to-target-data-mapping-and-etl-rules",
+      "title": "Source-to-target data mapping and ETL workbook",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/source-to-target-data-mapping-and-etl-rules?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/source-to-target-data-mapping-and-etl-rules/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "strategic-account-plan-and-buying-committee-map",
+      "title": "Account plan and buying committee map Excel workbook",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/strategic-account-plan-and-buying-committee-map?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/strategic-account-plan-and-buying-committee-map/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "strategic-account-planning-skill",
+      "title": "Strategic account planning skill for expansion deals",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/strategic-account-planning-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/strategic-account-planning-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "svg-architecture-sequence-and-data-flow-diagrams",
+      "title": "Create SVG architecture, sequence and data-flow views",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Bybit Engineering",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/svg-architecture-sequence-and-data-flow-diagrams?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/svg-architecture-sequence-and-data-flow-diagrams/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "system-architecture-diagrams-with-stack-icons",
+      "title": "Map enterprise stack architectures with service icons",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "caru-ini",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/system-architecture-diagrams-with-stack-icons?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/system-architecture-diagrams-with-stack-icons/cover.webp",
+      "formats": [
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "systems-implementation-and-onboarding-plan",
+      "title": "Enterprise systems implementation plan in Word",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/systems-implementation-and-onboarding-plan?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/systems-implementation-and-onboarding-plan/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "technical-demo-storyboard",
+      "title": "Build a live demo walkthrough with a PowerPoint storyboard",
+      "kind": "template",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/technical-demo-storyboard?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/technical-demo-storyboard/cover.webp",
+      "formats": [
+        "pptx"
+      ]
+    },
+    {
+      "slug": "technical-research-synthesis-for-notion",
+      "title": "Notion technical research synthesis skill and report",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "OpenAI / Notion",
+      "license": "MIT / Apache-2.0",
+      "url": "https://noumi.ai/resources/technical-research-synthesis-for-notion?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/technical-research-synthesis-for-notion/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "technical-sales-objection-handling-skill",
+      "title": "Technical objection playbook skill for enterprise deals",
+      "kind": "skill",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/technical-sales-objection-handling-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/technical-sales-objection-handling-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "three-year-saas-tco-and-roi-calculator",
+      "title": "Calculate 3-year SaaS TCO and payback in Excel",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/three-year-saas-tco-and-roi-calculator?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/three-year-saas-tco-and-roi-calculator/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "trade-study-and-sensitivity-analysis-skill",
+      "title": "Weighted trade study and sensitivity analysis skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/trade-study-and-sensitivity-analysis-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/trade-study-and-sensitivity-analysis-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "xlsx",
+        "zip"
+      ]
+    },
+    {
+      "slug": "uk-ico-data-protection-impact-assessment-template",
+      "title": "UK ICO data protection impact assessment Word template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "UK Information Commissioner's Office",
+      "license": "UK Open Government Licence v3.0",
+      "url": "https://noumi.ai/resources/uk-ico-data-protection-impact-assessment-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/uk-ico-data-protection-impact-assessment-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "user-acceptance-test-plan-and-sign-off-workbook",
+      "title": "UAT test plan and go-live sign-off workbook in Excel",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/user-acceptance-test-plan-and-sign-off-workbook?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/user-acceptance-test-plan-and-sign-off-workbook/cover.webp",
+      "formats": [
+        "xlsx"
       ]
     },
     {
@@ -1964,6 +2378,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/vendor-ai-security-review-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/vendor-ai-security-review-skill/cover.webp",
       "formats": [
@@ -1978,6 +2394,8 @@
       "kind": "skill",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
       "url": "https://noumi.ai/resources/vendor-security-pdf-form-extraction-skill?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/vendor-security-pdf-form-extraction-skill/cover.webp",
       "formats": [
@@ -1988,123 +2406,31 @@
       ]
     },
     {
-      "slug": "enterprise-it-and-cloud-rfp-response-template",
-      "title": "Enterprise IT and cloud RFP response Word template",
+      "slug": "vmware-to-cloud-migration-review-checklist",
+      "title": "VMware-to-cloud migration review Excel workbook",
       "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/enterprise-it-and-cloud-rfp-response-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/enterprise-it-and-cloud-rfp-response-template/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "iso-27001-gdpr-and-eu-ai-act-control-mapping",
-      "title": "ISO 27001, GDPR and EU AI Act control matrix workbook",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/iso-27001-gdpr-and-eu-ai-act-control-mapping?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/iso-27001-gdpr-and-eu-ai-act-control-mapping/cover.webp",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Microsoft FastTrack / Azure",
+      "license": "MIT",
+      "url": "https://noumi.ai/resources/vmware-to-cloud-migration-review-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/vmware-to-cloud-migration-review-checklist/cover.webp",
       "formats": [
         "xlsx"
       ]
     },
     {
-      "slug": "it-request-for-quotation-pricing-schedule",
-      "title": "Enterprise IT RFQ pricing schedule and option comparison",
+      "slug": "weighted-competitor-feature-and-tco-evaluation",
+      "title": "Weighted multi-competitor feature and TCO Excel matrix",
       "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/it-request-for-quotation-pricing-schedule?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/it-request-for-quotation-pricing-schedule/cover.webp",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/weighted-competitor-feature-and-tco-evaluation?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/weighted-competitor-feature-and-tco-evaluation/cover.webp",
       "formats": [
         "xlsx"
-      ]
-    },
-    {
-      "slug": "multi-domain-saas-rfp-requirements-matrix",
-      "title": "Multi-domain SaaS RFP requirements and effort matrix",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/multi-domain-saas-rfp-requirements-matrix?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/multi-domain-saas-rfp-requirements-matrix/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "nist-ai-600-1-generative-ai-profile",
-      "title": "Scope generative AI controls with NIST AI 600-1 PDF",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/nist-ai-600-1-generative-ai-profile?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/nist-ai-600-1-generative-ai-profile/cover.webp",
-      "formats": [
-        "pdf"
-      ]
-    },
-    {
-      "slug": "rfi-response-workbook-and-clarification-log",
-      "title": "Enterprise RFI response tracker and clarification log",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/rfi-response-workbook-and-clarification-log?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/rfi-response-workbook-and-clarification-log/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "rfp-bid-no-bid",
-      "title": "RFP bid/no-bid pursuit qualification scorecard in Word",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/rfp-bid-no-bid?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/rfp-bid-no-bid/cover.webp",
-      "formats": [
-        "docx"
-      ]
-    },
-    {
-      "slug": "rfp-compliance-matrix-template",
-      "title": "RFP compliance matrix template in Excel with 24 sample rows",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/rfp-compliance-matrix-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/rfp-compliance-matrix-template/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "security-questionnaire-template",
-      "title": "Answer customer security questionnaires in Excel",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/security-questionnaire-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/security-questionnaire-template/cover.webp",
-      "formats": [
-        "xlsx"
-      ]
-    },
-    {
-      "slug": "uk-ico-data-protection-impact-assessment-template",
-      "title": "UK ICO data protection impact assessment Word template",
-      "kind": "template",
-      "stage_slug": "rfp-security-compliance",
-      "stage_name": "RFP, security & compliance",
-      "url": "https://noumi.ai/resources/uk-ico-data-protection-impact-assessment-template?utm_source=github-resources",
-      "cover_url": "https://noumi.ai/assets/free-library/uk-ico-data-protection-impact-assessment-template/cover.webp",
-      "formats": [
-        "docx"
       ]
     },
     {
@@ -2113,10 +2439,45 @@
       "kind": "template",
       "stage_slug": "rfp-security-compliance",
       "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/weighted-it-vendor-evaluation-scorecard?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/weighted-it-vendor-evaluation-scorecard/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "word-statement-of-work-redlining-skill",
+      "title": "Statement of work redlining skill with tracked changes",
+      "kind": "skill",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/word-statement-of-work-redlining-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/word-statement-of-work-redlining-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "zero-trust-and-vpn-migration-assessment-skill",
+      "title": "Zero Trust and legacy VPN migration assessment skill",
+      "kind": "skill",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Cloudflare",
+      "license": "Apache-2.0",
+      "url": "https://noumi.ai/resources/zero-trust-and-vpn-migration-assessment-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/zero-trust-and-vpn-migration-assessment-skill/cover.webp",
+      "formats": [
+        "docx",
+        "md",
+        "xlsx",
+        "zip"
       ]
     }
   ]
