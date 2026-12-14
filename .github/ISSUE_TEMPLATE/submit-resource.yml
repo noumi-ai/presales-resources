@@ -1,0 +1,51 @@
+name: Submit a Presales Template or AI Skill
+description: Suggest a presales template, checklist, diagram, or AI skill for the Noumi Free Presales Library.
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Resource Title
+      placeholder: e.g., Enterprise SaaS Security Questionnaire Response Matrix
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Presales Deal Stage
+      options:
+        - Discovery & qualification
+        - Demo & prototypes
+        - PoC & mutual plans
+        - Architecture & diagrams
+        - Integration & migration
+        - RFP, security & compliance
+        - Business case & ROI
+        - Proposal, SOW & handoff
+        - Competitive intelligence
+        - Presales ops & QBR
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Resource Type
+      options:
+        - Editable Template (Excel / Word / PPTX / Draw.io)
+        - AI Agent Skill (SKILL.md)
+        - Reference Guide / Playbook
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Scenario & Description
+      placeholder: Describe when a Solution Engineer / Solution Consultant uses this asset and what deliverable it produces.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link or Sample Repository (Optional)
+      placeholder: https://...
