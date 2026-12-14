@@ -249,16 +249,14 @@ def build_repo(repo_root, raw_catalog):
 </p>
 
 <p align="center">
-  <a href="https://noumi.ai/resources?utm_source=github-resources"><img src="https://img.shields.io/badge/Free_Resources-{total}_Assets-1B4332?style=flat-square" alt="Total Resources" /></a>
-  <a href="https://noumi.ai/resources/templates?utm_source=github-resources"><img src="https://img.shields.io/badge/Templates_%26_Guides-{n_templates}-1D4ED8?style=flat-square" alt="Templates" /></a>
-  <a href="https://github.com/noumi-ai/presales-skills"><img src="https://img.shields.io/badge/AI_Agent_Skills-{n_skills}-111827?style=flat-square" alt="AI Skills" /></a>
-  <img src="https://img.shields.io/badge/Access-No_Sign--Up_Required-047857?style=flat-square" alt="No Sign Up" />
+  <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Browse All {total} Assets</strong></a> ·
+  <a href="https://noumi.ai/resources/templates?utm_source=github-resources"><strong>Templates &amp; Guides ({n_templates})</strong></a> ·
+  <a href="https://github.com/noumi-ai/presales-skills"><strong>AI Agent Skills ({n_skills})</strong></a> ·
+  <a href="https://noumi.ai?utm_source=github-resources"><strong>noumi.ai</strong></a> ·
+  <a href="LICENSE"><strong>MIT License</strong></a>
 </p>
 
-<p align="center">
-  <strong>The open directory of {total} free presales templates, workbooks, diagrams, and AI agent skills across all 10 B2B deal stages.</strong><br/>
-  Want to install all {n_skills} AI skills directly into Claude Code, Cursor, or Codex? Run <code>npx skills add noumi-ai/presales-skills</code> or visit <a href="https://github.com/noumi-ai/presales-skills"><code>noumi-ai/presales-skills</code></a>.
-</p>
+> **Open directory of {total} free presales templates, workbooks, architecture diagrams, and AI agent skills** across all 10 B2B deal stages — zero email gate or sign-up required. Install all {n_skills} AI skills into Claude Code, Cursor, or Codex via `npx skills add noumi-ai/presales-skills`.
 
 ---
 
