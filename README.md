@@ -1,18 +1,55 @@
 <p align="center">
   <a href="https://noumi.ai/resources?utm_source=github-resources&utm_medium=banner">
-    <img src="assets/banner-presales-resources.png" alt="Noumi Free Presales Templates and AI Skills" width="100%" />
+    <img src="assets/banner-presales-resources.png" alt="Noumi Free Presales Templates and AI Skills — 165 Assets Across 10 Deal Stages" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Browse All 165 Assets</strong></a> ·
-  <a href="https://noumi.ai/resources/templates?utm_source=github-resources"><strong>Templates &amp; Guides (89)</strong></a> ·
-  <a href="https://github.com/noumi-ai/presales-skills"><strong>AI Agent Skills (76)</strong></a> ·
-  <a href="https://noumi.ai?utm_source=github-resources"><strong>noumi.ai</strong></a> ·
-  <a href="LICENSE"><strong>MIT License</strong></a>
+  <a href="#what-this-repository-is"><strong>Overview</strong></a> ·
+  <a href="#presales-scenarios--pain-points-solved"><strong>Scenarios &amp; Pain Points</strong></a> ·
+  <a href="#featured-previews-zero-sign-up-download"><strong>Featured Previews</strong></a> ·
+  <a href="#all-10-presales-deal-stages-165-assets"><strong>All 165 Resources</strong></a> ·
+  <a href="https://github.com/noumi-ai/presales-skills"><strong>Install 76 AI Skills</strong></a> ·
+  <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Web Gallery</strong></a>
 </p>
 
-> **Open directory of 165 free presales templates, workbooks, architecture diagrams, and AI agent skills** across all 10 B2B deal stages — zero email gate or sign-up required. Install all 76 AI skills into Claude Code, Cursor, or Codex via `npx skills add noumi-ai/presales-skills`.
+# Free Presales Templates, Workbooks & AI Skills (165 Resources)
+
+## What This Repository Is
+
+**`noumi-ai/presales-resources`** is an open, structured directory of **165 free B2B presales assets**—including **89 editable templates and reference guides** (Excel `.xlsx`, Word `.docx`, PowerPoint `.pptx`, Draw.io `.drawio`, and YAML/PlantUML blueprints) plus **76 installable AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
+
+Every item links directly to its visual page preview and zero-signup download page on the [Noumi Free Presales Library](https://noumi.ai/resources?utm_source=github-resources) so this repository stays fast, searchable, and automatically up to date.
+
+---
+
+## Who This Is Built For
+
+- **Sales Engineers (SEs) & Solution Consultants (SCs)** who need client-ready RFP matrices, PoC plans, Mutual Action Plans (MAPs), and executive decks without starting from blank files.
+- **Solutions Architects (SAs)** looking for editable AWS/Azure/GCP architecture templates, C4 models, security review checklists, and integration runbooks.
+- **Presales Leaders & RevOps / Proposal Managers** standardizing qualification scorecards, bid/no-bid memos, CFO TCO models, SOW handoffs, and QBR templates across a team.
+- **B2B Technical Founders** running enterprise technical sales cycles without a dedicated proposal team.
+
+---
+
+## Presales Scenarios & Pain Points Solved
+
+| Common Presales Bottleneck | Deal Stage | Ready-to-Use Free Resources |
+| :--- | :--- | :--- |
+| **Gated vendor templates** force you to hand over a corporate email and take cold sales calls just to see a basic spreadsheet | Every Stage | All 165 templates &amp; skills are **100% ungated**—inspect page previews and download native editable files immediately |
+| **Blank-page paralysis on RFPs &amp; RFIs** leads to missed compliance clauses and inconsistent team scoring | [RFP, Security &amp; Compliance](docs/rfp-security-compliance.md) | [RFP Compliance Matrix (XLSX)](https://noumi.ai/resources/rfp-compliance-matrix-template?utm_source=github-resources), [Bid/No-Bid Scorecard (DOCX)](https://noumi.ai/resources/rfp-bid-no-bid?utm_source=github-resources), [RFI Clarification Log (XLSX)](https://noumi.ai/resources/rfi-response-workbook-and-clarification-log?utm_source=github-resources) |
+| **Inconsistent cloud &amp; security diagrams** slow down technical architecture reviews and security sign-off | [Architecture &amp; Diagrams](docs/architecture-diagrams.md) | [AWS Draw.io Diagrams](https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources), [C4 PlantUML Templates](https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources), [Azure Landing Zone Checklist](https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources) |
+| **PoCs drag on without exit criteria** and champions struggle to justify budget to the CFO | [PoC &amp; Mutual Plans](docs/poc-pov.md) · [Business Case &amp; ROI](docs/business-case-roi.md) | [PoC Success Criteria (DOCX)](https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources), [Mutual Action Plan Tracker (XLSX)](https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources), [Cloud vs. On-Prem TCO Model (XLSX)](https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources) |
+| **Rocky sales-to-delivery handoffs** cause post-sale surprises and scope disputes | [Proposal, SOW &amp; Handoff](docs/proposal-sow-handoff.md) | [Software Implementation SOW (DOCX)](https://noumi.ai/resources/software-implementation-statement-of-work?utm_source=github-resources), [Kickoff Roadmap Deck (PPTX)](https://noumi.ai/resources/software-implementation-kickoff-roadmap-deck?utm_source=github-resources), [Deliverable Acceptance Criteria (DOCX)](https://noumi.ai/resources/deliverable-expectations-and-acceptance-criteria?utm_source=github-resources) |
+
+---
+
+## Why This Resource Library Is One of a Kind
+
+1. **Full 10-stage B2B presales coverage in one structured repo** — instead of hunting across 20 scattered blogs, every stage from Discovery and Demo Prototyping through Architecture, RFP/Security, PoC, ROI, SOW, and QBR lives in one unified taxonomy (`docs/*.md`).
+2. **Real worked examples, not empty shells** — flagship workbooks include populated sample rows, formulas, dashboards, and quality gates alongside clean blank tabs.
+3. **Templates + AI Agent Skills paired together** — download editable Office/Draw.io files here, or install all 76 matching AI workflows directly into Claude Code, Cursor, Codex, or Gemini CLI via [`noumi-ai/presales-skills`](https://github.com/noumi-ai/presales-skills).
+4. **Zero sign-up wall &amp; daily auto-sync** — no corporate email forms, no PDF paywalls, continuously synced with [noumi.ai/resources](https://noumi.ai/resources?utm_source=github-resources).
 
 ---
 
@@ -33,20 +70,9 @@
 
 ---
 
-## GitHub Directory vs. Noumi Web Library
-
-| Feature | This GitHub Directory | [noumi.ai/resources](https://noumi.ai/resources?utm_source=github-resources) |
-| :--- | :--- | :--- |
-| **Browse by deal stage** | 10 Markdown stage files in [`docs/`](docs/) | Instant filter by stage, format (`XLSX / DOCX / PPTX / Draw.io / SKILL.md`), and full-text search |
-| **Page-by-page visual preview** | Cover thumbnails | Full multi-page document & diagram previews before downloading |
-| **Direct download** | Deep links to each asset page | One-click download with **zero email gate or sign-up** |
-| **Run with your own RFP / deal files** | Manual editing locally | Open inside Noumi's encrypted, isolated workspace to generate source-grounded deliverables |
-
----
-
 ## All 10 Presales Deal Stages (165 Assets)
 
-| Stage | Focus | Templates & Guides | AI Skills | Web Gallery |
+| Stage | What It Covers | Templates &amp; Guides | AI Skills | Full Stage List / Web Gallery |
 | :--- | :--- | :---: | :---: | :--- |
 | **[Discovery & qualification](docs/discovery-qualification.md)** | Account dossiers, stakeholder maps, call prep briefs, and qualification scorecards | 3 | 10 | [Open Gallery →](https://noumi.ai/resources/discovery-qualification?utm_source=github-resources) |
 | **[Demo & prototypes](docs/demo-storytelling.md)** | Interactive demo interfaces, customer storytelling decks, and prototype scripts | 3 | 11 | [Open Gallery →](https://noumi.ai/resources/demo-storytelling?utm_source=github-resources) |
@@ -146,14 +172,28 @@
 
 ---
 
-## Install the 76 Presales AI Agent Skills
+## Install All 76 Matching AI Agent Skills
 
 ```bash
 npx skills add noumi-ai/presales-skills
 ```
 
-## Contributing & Auto-Sync
+---
 
-- **Auto-Synced Daily:** This index stays in sync with [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) via GitHub Actions (last synced: `2026-12-14`).
-- **Submit a Template or Skill:** [Open a Resource Submission Issue](../../issues/new?template=submit-resource.yml) and share what presales workflow you want added next.
-- **License:** MIT
+## Frequently Asked Questions (FAQ)
+
+### Where can Sales Engineers download free, editable RFP, PoC, and SOW templates without giving a work email?
+Every template indexed in `noumi-ai/presales-resources` (87 editable `.xlsx`, `.docx`, `.pptx`, and `.drawio` assets plus 2 reference guides) can be previewed page-by-page and downloaded with zero email gate at [noumi.ai/resources](https://noumi.ai/resources?utm_source=github-resources).
+
+### What presales deal stages are included in this collection?
+All 10 core B2B presales stages: Discovery &amp; qualification, Demo &amp; prototypes, PoC &amp; mutual plans, Architecture &amp; diagrams, Integration &amp; migration, RFP/security &amp; compliance, Business case &amp; ROI, Proposal/SOW &amp; handoff, Competitive intelligence, and Presales ops &amp; QBR.
+
+### How does this GitHub index differ from the Noumi web workspace?
+Use this repository and the free downloads when you want standalone templates or local CLI skills to edit manually. When a complex enterprise deal requires parsing 200-page RFPs, reconciling addendum emails, and keeping proposals, matrices, and architecture docs synchronized with exact source quotes inside an encrypted, isolated workspace, you can run the workflow in [Noumi](https://noumi.ai?utm_source=github-resources).
+
+### Can I request or contribute a presales template?
+Yes — [open a Resource Submission Issue](../../issues/new?template=submit-resource.yml) with the presales scenario and deliverable format you need.
+
+---
+
+*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-14`) · Licensed under [MIT](LICENSE).*
