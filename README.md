@@ -8,16 +8,16 @@
   <a href="#what-this-repository-is"><strong>Overview</strong></a> ·
   <a href="#presales-scenarios--pain-points-solved"><strong>Scenarios &amp; Pain Points</strong></a> ·
   <a href="#featured-previews-zero-sign-up-download"><strong>Featured Previews</strong></a> ·
-  <a href="#all-10-presales-deal-stages-165-assets"><strong>All 165 Resources</strong></a> ·
+  <a href="#all-10-presales-deal-stages-166-assets"><strong>All 166 Resources</strong></a> ·
   <a href="https://github.com/noumi-ai/presales-skills"><strong>Curated 76 AI Skills</strong></a> ·
   <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Web Gallery</strong></a>
 </p>
 
-# Free Presales Templates, Workbooks & Curated AI Skills (165 Resources)
+# Free Presales Templates, Workbooks & Curated AI Skills (166 Resources)
 
 ## What This Repository Is
 
-**`noumi-ai/presales-resources`** is an open, structured directory of **165 free B2B presales assets**—including **89 editable templates and reference guides** (53 authored by Noumi plus curated open-licensed templates in `.xlsx`, `.docx`, `.pptx`, `.drawio`, and PlantUML) and **76 curated open-source AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
+**`noumi-ai/presales-resources`** is an open, structured directory of **166 free B2B presales assets**—including **90 editable templates and reference guides** (54 authored by Noumi plus curated open-licensed templates in `.xlsx`, `.docx`, `.pptx`, `.drawio`, and PlantUML) and **76 curated open-source AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
 
 Every item links directly to its visual page preview and zero-signup download page on the [Noumi Free Presales Library](https://noumi.ai/resources?utm_source=github-resources), along with transparent authorship and license attribution in each stage table (`docs/*.md`) and at [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
@@ -36,7 +36,7 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 | Common Presales Bottleneck | Deal Stage | Ready-to-Use Free Resources |
 | :--- | :--- | :--- |
-| **Gated vendor templates** force you to hand over a corporate email and take cold sales calls just to see a basic spreadsheet | Every Stage | All 165 templates &amp; skills are **100% ungated**—inspect page previews and download native editable files immediately |
+| **Gated vendor templates** force you to hand over a corporate email and take cold sales calls just to see a basic spreadsheet | Every Stage | All 166 templates &amp; skills are **100% ungated**—inspect page previews and download native editable files immediately |
 | **Blank-page paralysis on RFPs &amp; RFIs** leads to missed compliance clauses and inconsistent team scoring | [RFP, Security &amp; Compliance](docs/rfp-security-compliance.md) | [RFP Compliance Matrix (XLSX)](https://noumi.ai/resources/rfp-compliance-matrix-template?utm_source=github-resources), [Bid/No-Bid Scorecard (DOCX)](https://noumi.ai/resources/rfp-bid-no-bid?utm_source=github-resources), [RFI Clarification Log (XLSX)](https://noumi.ai/resources/rfi-response-workbook-and-clarification-log?utm_source=github-resources) |
 | **Inconsistent cloud &amp; security diagrams** slow down technical architecture reviews and security sign-off | [Architecture &amp; Diagrams](docs/architecture-diagrams.md) | [AWS Draw.io Diagrams](https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources), [C4 PlantUML Templates](https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources), [Azure Landing Zone Checklist](https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources) |
 | **PoCs drag on without exit criteria** and champions struggle to justify budget to the CFO | [PoC &amp; Mutual Plans](docs/poc-pov.md) · [Business Case &amp; ROI](docs/business-case-roi.md) | [PoC Success Criteria (DOCX)](https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources), [Mutual Action Plan Tracker (XLSX)](https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources), [Cloud vs. On-Prem TCO Model (XLSX)](https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources) |
@@ -61,12 +61,12 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 ---
 
-## All 10 Presales Deal Stages (165 Assets)
+## All 10 Presales Deal Stages (166 Assets)
 
 | Stage | What It Covers | Templates &amp; Guides | AI Skills | Full Stage List / Web Gallery |
 | :--- | :--- | :---: | :---: | :--- |
 | **[Discovery & qualification](docs/discovery-qualification.md)** | Account dossiers, stakeholder maps, call prep briefs, and qualification scorecards | 3 | 10 | [Open Gallery →](https://noumi.ai/resources/discovery-qualification?utm_source=github-resources) |
-| **[Demo & prototypes](docs/demo-storytelling.md)** | Interactive demo interfaces, customer storytelling decks, and prototype scripts | 3 | 11 | [Open Gallery →](https://noumi.ai/resources/demo-storytelling?utm_source=github-resources) |
+| **[Demo & prototypes](docs/demo-storytelling.md)** | Interactive demo interfaces, customer storytelling decks, and prototype scripts | 4 | 11 | [Open Gallery →](https://noumi.ai/resources/demo-storytelling?utm_source=github-resources) |
 | **[PoC & mutual plans](docs/poc-pov.md)** | PoC success criteria, mutual action plans (MAP), and close-timeline trackers | 7 | 6 | [Open Gallery →](https://noumi.ai/resources/poc-pov?utm_source=github-resources) |
 | **[Architecture & diagrams](docs/architecture-diagrams.md)** | AWS/Azure/GCP diagrams, Draw.io templates, C4 models, and threat-model workflows | 13 | 15 | [Open Gallery →](https://noumi.ai/resources/architecture-diagrams?utm_source=github-resources) |
 | **[Integration & migration](docs/integration-api-migration.md)** | API mapping specs, data migration runbooks, and integration architecture checklists | 10 | 1 | [Open Gallery →](https://noumi.ai/resources/integration-api-migration?utm_source=github-resources) |
@@ -88,13 +88,13 @@ Every item links directly to its visual page preview and zero-signup download pa
 - **[Account research skill for first sales call briefs](https://noumi.ai/resources/account-research-brief-for-a-first-sales-call?utm_source=github-resources)** (`AI Skill`, Anthropic) — Presales engineers pair CRM history, public company news, and role details to draft a first-call dossier. Use the out...
 - *[+ 9 more in Discovery & qualification →](docs/discovery-qualification.md)*
 
-### Demo & prototypes (14 assets) — [See full list →](docs/demo-storytelling.md)
+### Demo & prototypes (15 assets) — [See full list →](docs/demo-storytelling.md)
 
 - **[Enterprise solution overview and value proposal PPTX](https://noumi.ai/resources/enterprise-solution-overview-and-value-deck?utm_source=github-resources)** (`PPTX`, Noumi) — Presales engineers and account leads turn discovery costs and architecture details into an editable PowerPoint value...
 - **[Executive demo opening and value story PPTX pitch deck](https://noumi.ai/resources/executive-demo-opening-and-value-story-deck?utm_source=github-resources)** (`PPTX`, Noumi) — Solutions engineers turn discovery mandates and cost-of-inaction metrics into a brief PowerPoint opening that maps li...
+- **[Sales Demo Environment Checklist](https://noumi.ai/resources/sales-demo-environment-checklist?utm_source=github-resources)** (`XLSX`, Noumi) — Sales engineers can use this free Excel checklist to test a sales demo environment before a customer call. Enter the...
 - **[Build a live demo walkthrough with a PowerPoint storyboard](https://noumi.ai/resources/technical-demo-storyboard?utm_source=github-resources)** (`PPTX`, Noumi) — Enter buyer workflows and click paths into this PowerPoint deck to build a six-scene demo plan connecting four person...
-- **[Customer demo UI art direction and reference skill](https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-resources)** (`AI Skill`, Nutlope) — Presales engineers apply this art direction skill to product positioning and screen copy to test distinct visual styl...
-- *[+ 10 more in Demo & prototypes →](docs/demo-storytelling.md)*
+- *[+ 11 more in Demo & prototypes →](docs/demo-storytelling.md)*
 
 ### PoC & mutual plans (13 assets) — [See full list →](docs/poc-pov.md)
 
@@ -166,9 +166,9 @@ Every item links directly to its visual page preview and zero-signup download pa
 ## Licensing & Attribution
 
 - **Repository Index &amp; Scripts**: This repository's Markdown index, `manifest.json`, and sync script are licensed by Noumi under [MIT](LICENSE).
-- **Noumi-Authored Templates (53 assets)**: Free to download, use, and adapt for internal and client presales work.
+- **Noumi-Authored Templates (54 assets)**: Free to download, use, and adapt for internal and client presales work.
 - **Curated Third-Party Resources (112 assets)**: Redistributed/linked under their respective original open-source or open-content licenses (`Apache-2.0`, `MIT`, `CC BY 4.0`, `ISC`, etc.). See each stage table in `docs/*.md`, [`noumi-ai/presales-skills/THIRD_PARTY_NOTICES.md`](https://github.com/noumi-ai/presales-skills/blob/main/THIRD_PARTY_NOTICES.md), and [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
 ---
 
-*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-18`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
+*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-19`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*

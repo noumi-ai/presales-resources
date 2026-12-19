@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T08:40:48Z",
-  "total": 165,
+  "updated_at": "2026-12-19T08:23:45Z",
+  "total": 166,
   "skills_count": 76,
-  "templates_and_guides_count": 89,
-  "noumi_authored_count": 53,
+  "templates_and_guides_count": 90,
+  "noumi_authored_count": 54,
   "third_party_curated_count": 112,
   "source": "https://noumi.ai/resources",
   "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
@@ -2058,6 +2058,20 @@
       "formats": [
         "docx",
         "zip"
+      ]
+    },
+    {
+      "slug": "sales-demo-environment-checklist",
+      "title": "Sales Demo Environment Checklist",
+      "kind": "template",
+      "stage_slug": "demo-storytelling",
+      "stage_name": "Demo & prototypes",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/sales-demo-environment-checklist?utm_source=github-resources",
+      "cover_url": null,
+      "formats": [
+        "xlsx"
       ]
     },
     {

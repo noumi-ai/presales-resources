@@ -1,4 +1,4 @@
-# Demo & prototypes — Free Presales Templates & AI Skills (14 Assets)
+# Demo & prototypes — Free Presales Templates & AI Skills (15 Assets)
 
 > Interactive demo interfaces, customer storytelling decks, and prototype scripts
 > Browse interactive previews & zero-signup downloads: **[noumi.ai/resources/demo-storytelling](https://noumi.ai/resources/demo-storytelling?utm_source=github-resources)** · [← Back to All 10 Stages](../README.md)
@@ -7,6 +7,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **Enterprise solution overview and value proposal PPTX** | `PPTX` | Noumi · `Free to use and adapt` | Presales engineers and account leads turn discovery costs and architecture details into an editable PowerPoint value proposal for executi... | [Preview & Download →](https://noumi.ai/resources/enterprise-solution-overview-and-value-deck?utm_source=github-resources) |
 | **Executive demo opening and value story PPTX pitch deck** | `PPTX` | Noumi · `Free to use and adapt` | Solutions engineers turn discovery mandates and cost-of-inaction metrics into a brief PowerPoint opening that maps live demo workflows to... | [Preview & Download →](https://noumi.ai/resources/executive-demo-opening-and-value-story-deck?utm_source=github-resources) |
+| **Sales Demo Environment Checklist** | `XLSX` | Noumi · `Free to use and adapt` | Sales engineers can use this free Excel checklist to test a sales demo environment before a customer call. Enter the demo time, assign ow... | [Preview & Download →](https://noumi.ai/resources/sales-demo-environment-checklist?utm_source=github-resources) |
 | **Build a live demo walkthrough with a PowerPoint storyboard** | `PPTX` | Noumi · `Free to use and adapt` | Enter buyer workflows and click paths into this PowerPoint deck to build a six-scene demo plan connecting four personas to 12 value proof... | [Preview & Download →](https://noumi.ai/resources/technical-demo-storyboard?utm_source=github-resources) |
 | **Customer demo UI art direction and reference skill** | `AI Skill` | Nutlope · `MIT` | Presales engineers apply this art direction skill to product positioning and screen copy to test distinct visual styles before building a... | [Preview & Download →](https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-resources) |
 | **Customer discovery clickable HTML prototype skill** | `AI Skill` | AWS Samples · `MIT-0` | Presales engineers pair customer workflow notes with this skill to produce a browser prototype. Run the resulting screens with buyers to... | [Preview & Download →](https://noumi.ai/resources/clickable-customer-discovery-prototype-skill?utm_source=github-resources) |
