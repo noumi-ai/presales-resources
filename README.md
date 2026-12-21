@@ -171,4 +171,4 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 ---
 
-*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-20`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
+*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-21`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
