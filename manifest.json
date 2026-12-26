@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25T09:23:01Z",
-  "total": 166,
+  "updated_at": "2026-12-26T08:56:09Z",
+  "total": 172,
   "skills_count": 76,
-  "templates_and_guides_count": 90,
-  "noumi_authored_count": 54,
-  "third_party_curated_count": 112,
+  "templates_and_guides_count": 96,
+  "noumi_authored_count": 55,
+  "third_party_curated_count": 117,
   "source": "https://noumi.ai/resources",
   "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
   "items": [
@@ -773,6 +773,20 @@
         "docx",
         "md",
         "zip"
+      ]
+    },
+    {
+      "slug": "deal-desk-approval-request-template",
+      "title": "Deal Desk Approval Request Template",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/deal-desk-approval-request-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/deal-desk-approval-request-template/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -1570,6 +1584,66 @@
         "md",
         "zip"
       ]
+    },
+    {
+      "slug": "memes",
+      "title": "Memes",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/memes?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "bid-and-proposal",
+      "title": "Bid And Proposal",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/bid-and-proposal?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "business-analyst",
+      "title": "Business Analyst",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/business-analyst?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "presales",
+      "title": "Presales",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/presales?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "project-management",
+      "title": "Project Management",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/project-management?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
     },
     {
       "slug": "mermaid-architecture-and-c4-diagram-templates",
