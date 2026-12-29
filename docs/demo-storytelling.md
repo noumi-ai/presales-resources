@@ -1,10 +1,11 @@
-# Demo & prototypes — Free Presales Templates & AI Skills (15 Assets)
+# Demo & prototypes — Free Presales Templates & AI Skills (16 Assets)
 
 > Interactive demo interfaces, customer storytelling decks, and prototype scripts
 > Browse interactive previews & zero-signup downloads: **[noumi.ai/resources/demo-storytelling](https://noumi.ai/resources/demo-storytelling?utm_source=github-resources)** · [← Back to All 10 Stages](../README.md)
 
 | Resource | Type / Format | Author & License | What You Get | Direct Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Buyer Review Agenda for a Software Proposal** | `DOCX` | Noumi · `Free to use and adapt` | Run a timed proposal review with the buyer. This Word agenda gives the presales lead space to record decisions, missing evidence and foll... | [Preview & Download →](https://noumi.ai/resources/buyer-review-agenda-for-a-software-proposal?utm_source=github-resources) |
 | **Enterprise solution overview and value proposal PPTX** | `PPTX` | Noumi · `Free to use and adapt` | Presales engineers and account leads turn discovery costs and architecture details into an editable PowerPoint value proposal for executi... | [Preview & Download →](https://noumi.ai/resources/enterprise-solution-overview-and-value-deck?utm_source=github-resources) |
 | **Executive demo opening and value story PPTX pitch deck** | `PPTX` | Noumi · `Free to use and adapt` | Solutions engineers turn discovery mandates and cost-of-inaction metrics into a brief PowerPoint opening that maps live demo workflows to... | [Preview & Download →](https://noumi.ai/resources/executive-demo-opening-and-value-story-deck?utm_source=github-resources) |
 | **Sales Demo Environment Checklist** | `XLSX` | Noumi · `Free to use and adapt` | Sales engineers can use this free Excel checklist to test a sales demo environment before a customer call. Enter the demo time, assign ow... | [Preview & Download →](https://noumi.ai/resources/sales-demo-environment-checklist?utm_source=github-resources) |
