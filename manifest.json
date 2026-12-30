@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T09:54:13Z",
-  "total": 287,
+  "updated_at": "2026-12-30T09:44:52Z",
+  "total": 288,
   "skills_count": 96,
-  "templates_and_guides_count": 191,
+  "templates_and_guides_count": 192,
   "noumi_authored_count": 141,
-  "third_party_curated_count": 146,
+  "third_party_curated_count": 147,
   "source": "https://noumi.ai/resources",
   "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
   "items": [
@@ -2548,6 +2548,18 @@
       "author": "See resource page",
       "license": "See resource page",
       "url": "https://noumi.ai/resources/business-analyst?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "cross-role",
+      "title": "Cross Role",
+      "kind": "template",
+      "stage_slug": "memes",
+      "stage_name": "Project Memes",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/cross-role?utm_source=github-resources",
       "cover_url": null,
       "formats": []
     },

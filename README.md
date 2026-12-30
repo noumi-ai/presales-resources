@@ -8,16 +8,16 @@
   <a href="#what-this-repository-is"><strong>Overview</strong></a> ·
   <a href="#presales-scenarios--pain-points-solved"><strong>Scenarios &amp; Pain Points</strong></a> ·
   <a href="#featured-previews-zero-sign-up-download"><strong>Featured Previews</strong></a> ·
-  <a href="#all-10-presales-deal-stages-287-assets"><strong>All 287 Resources</strong></a> ·
+  <a href="#all-10-presales-deal-stages-288-assets"><strong>All 288 Resources</strong></a> ·
   <a href="https://github.com/noumi-ai/presales-skills"><strong>Curated 96 AI Skills</strong></a> ·
   <a href="https://noumi.ai/resources?utm_source=github-resources"><strong>Web Gallery</strong></a>
 </p>
 
-# Free Presales Templates, Workbooks & Curated AI Skills (287 Resources)
+# Free Presales Templates, Workbooks & Curated AI Skills (288 Resources)
 
 ## What This Repository Is
 
-**`noumi-ai/presales-resources`** is an open, structured directory of **287 free B2B presales assets**—including **191 editable templates and reference guides** (141 authored by Noumi plus curated open-licensed templates in `.xlsx`, `.docx`, `.pptx`, `.drawio`, and PlantUML) and **96 curated open-source AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
+**`noumi-ai/presales-resources`** is an open, structured directory of **288 free B2B presales assets**—including **192 editable templates and reference guides** (141 authored by Noumi plus curated open-licensed templates in `.xlsx`, `.docx`, `.pptx`, `.drawio`, and PlantUML) and **96 curated open-source AI Agent Skills (`SKILL.md`)**—organized cleanly across all **10 enterprise deal stages**.
 
 Every item links directly to its visual page preview and zero-signup download page on the [Noumi Free Presales Library](https://noumi.ai/resources?utm_source=github-resources), along with transparent authorship and license attribution in each stage table (`docs/*.md`) and at [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
@@ -36,7 +36,7 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 | Common Presales Bottleneck | Deal Stage | Ready-to-Use Free Resources |
 | :--- | :--- | :--- |
-| **Gated vendor templates** force you to hand over a corporate email and take cold sales calls just to see a basic spreadsheet | Every Stage | All 287 templates &amp; skills are **100% ungated**—inspect page previews and download native editable files immediately |
+| **Gated vendor templates** force you to hand over a corporate email and take cold sales calls just to see a basic spreadsheet | Every Stage | All 288 templates &amp; skills are **100% ungated**—inspect page previews and download native editable files immediately |
 | **Blank-page paralysis on RFPs &amp; RFIs** leads to missed compliance clauses and inconsistent team scoring | [RFP, Security &amp; Compliance](docs/rfp-security-compliance.md) | [RFP Compliance Matrix (XLSX)](https://noumi.ai/resources/rfp-compliance-matrix-template?utm_source=github-resources), [Bid/No-Bid Scorecard (DOCX)](https://noumi.ai/resources/rfp-bid-no-bid?utm_source=github-resources), [RFI Clarification Log (XLSX)](https://noumi.ai/resources/rfi-response-workbook-and-clarification-log?utm_source=github-resources) |
 | **Inconsistent cloud &amp; security diagrams** slow down technical architecture reviews and security sign-off | [Architecture &amp; Diagrams](docs/architecture-diagrams.md) | [AWS Draw.io Diagrams](https://noumi.ai/resources/aws-architecture-diagrams-in-draw-io?utm_source=github-resources), [C4 PlantUML Templates](https://noumi.ai/resources/c4-architecture-diagram-templates-for-plantuml?utm_source=github-resources), [Azure Landing Zone Checklist](https://noumi.ai/resources/azure-landing-zone-architecture-review-checklist?utm_source=github-resources) |
 | **PoCs drag on without exit criteria** and champions struggle to justify budget to the CFO | [PoC &amp; Mutual Plans](docs/poc-pov.md) · [Business Case &amp; ROI](docs/business-case-roi.md) | [PoC Success Criteria (DOCX)](https://noumi.ai/resources/poc-success-criteria?utm_source=github-resources), [Mutual Action Plan Tracker (XLSX)](https://noumi.ai/resources/mutual-action-plan-and-close-timeline?utm_source=github-resources), [Cloud vs. On-Prem TCO Model (XLSX)](https://noumi.ai/resources/cloud-vs-on-prem-tco?utm_source=github-resources) |
@@ -61,7 +61,7 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 ---
 
-## All 10 Presales Deal Stages (287 Assets)
+## All 10 Presales Deal Stages (288 Assets)
 
 | Stage | What It Covers | Templates &amp; Guides | AI Skills | Full Stage List / Web Gallery |
 | :--- | :--- | :---: | :---: | :--- |
@@ -167,8 +167,8 @@ Every item links directly to its visual page preview and zero-signup download pa
 
 - **Repository Index &amp; Scripts**: This repository's Markdown index, `manifest.json`, and sync script are licensed by Noumi under [MIT](LICENSE).
 - **Noumi-Authored Templates (141 assets)**: Free to download, use, and adapt for internal and client presales work.
-- **Curated Third-Party Resources (146 assets)**: Redistributed/linked under their respective original open-source or open-content licenses (`Apache-2.0`, `MIT`, `CC BY 4.0`, `ISC`, etc.). See each stage table in `docs/*.md`, [`noumi-ai/presales-skills/THIRD_PARTY_NOTICES.md`](https://github.com/noumi-ai/presales-skills/blob/main/THIRD_PARTY_NOTICES.md), and [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
+- **Curated Third-Party Resources (147 assets)**: Redistributed/linked under their respective original open-source or open-content licenses (`Apache-2.0`, `MIT`, `CC BY 4.0`, `ISC`, etc.). See each stage table in `docs/*.md`, [`noumi-ai/presales-skills/THIRD_PARTY_NOTICES.md`](https://github.com/noumi-ai/presales-skills/blob/main/THIRD_PARTY_NOTICES.md), and [noumi.ai/open-source-notices](https://noumi.ai/open-source-notices).
 
 ---
 
-*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-29`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
+*Auto-synced daily from [`noumi.ai/resources`](https://noumi.ai/resources?utm_source=github-resources) (last synced: `2026-12-30`) · Repo index licensed under [MIT](LICENSE); linked assets retain their respective original licenses.*
