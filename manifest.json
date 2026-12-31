@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T09:44:52Z",
-  "total": 288,
-  "skills_count": 96,
-  "templates_and_guides_count": 192,
-  "noumi_authored_count": 141,
-  "third_party_curated_count": 147,
+  "updated_at": "2026-12-31T09:46:17Z",
+  "total": 373,
+  "skills_count": 108,
+  "templates_and_guides_count": 265,
+  "noumi_authored_count": 222,
+  "third_party_curated_count": 151,
   "source": "https://noumi.ai/resources",
   "license_note": "MIT license applies to this repository's directory index, scripts, and README only. Each linked resource retains its original authorship and license as listed per item.",
   "items": [
@@ -150,6 +150,18 @@
       "formats": []
     },
     {
+      "slug": "ai-skills?page=5",
+      "title": "Ai Skills?Page=5",
+      "kind": "template",
+      "stage_slug": "general",
+      "stage_name": "Free Library",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/ai-skills?page=5?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
       "slug": "api-capacity-and-responsibility-schedule",
       "title": "API Capacity and Responsibility Schedule",
       "kind": "template",
@@ -174,7 +186,8 @@
       "url": "https://noumi.ai/resources/api-integration-interview-worksheet?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/api-integration-interview-worksheet/cover.webp",
       "formats": [
-        "docx"
+        "docx",
+        "xlsx"
       ]
     },
     {
@@ -539,6 +552,20 @@
       ]
     },
     {
+      "slug": "best-and-final-offer-request-template",
+      "title": "Best and Final Offer Request Template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/best-and-final-offer-request-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/best-and-final-offer-request-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "bid-approval-deadline-planner",
       "title": "Bid Approval Deadline Planner",
       "kind": "template",
@@ -597,6 +624,20 @@
       ]
     },
     {
+      "slug": "bidder-conference-agenda-template",
+      "title": "Bidder Conference Agenda Template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/bidder-conference-agenda-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/bidder-conference-agenda-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "business-benefits-evidence-register",
       "title": "Business Benefits Evidence Register",
       "kind": "template",
@@ -611,6 +652,20 @@
       ]
     },
     {
+      "slug": "business-process-exception-example",
+      "title": "Business Process Exception Example for a Split Shipment",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/business-process-exception-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/business-process-exception-example/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
       "slug": "business-requirements-crosswalk-for-proposals",
       "title": "Business Requirements Crosswalk for Proposals",
       "kind": "template",
@@ -620,6 +675,36 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/business-requirements-crosswalk-for-proposals?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/business-requirements-crosswalk-for-proposals/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "business-rule-ambiguity-detection-skill",
+      "title": "Business Rule Ambiguity Detection Skill",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/business-rule-ambiguity-detection-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/business-rule-ambiguity-detection-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "business-rules-matrix-template",
+      "title": "Business Rules Matrix Template for Gaps and Overlaps",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/business-rules-matrix-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/business-rules-matrix-template/cover.webp",
       "formats": [
         "xlsx"
       ]
@@ -651,7 +736,8 @@
       "url": "https://noumi.ai/resources/buyer-review-agenda-for-a-software-proposal?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/buyer-review-agenda-for-a-software-proposal/cover.webp",
       "formats": [
-        "docx"
+        "docx",
+        "xlsx"
       ]
     },
     {
@@ -700,6 +786,20 @@
       ]
     },
     {
+      "slug": "cable-schedule-template",
+      "title": "Cable Schedule Template for Measured Runs and Cut Lengths",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/cable-schedule-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/cable-schedule-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "california-rfi-75001-response-evidence-file",
       "title": "California RFI 75001 Response Evidence File",
       "kind": "template",
@@ -723,6 +823,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/capex-and-opex-cloud-budget-transition-model?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/capex-and-opex-cloud-budget-transition-model/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "cctv-storage-calculator",
+      "title": "CCTV Storage Calculator for Recording Hours and Retention",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/cctv-storage-calculator?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/cctv-storage-calculator/cover.webp",
       "formats": [
         "xlsx"
       ]
@@ -1006,6 +1120,152 @@
       ]
     },
     {
+      "slug": "consulting-deliverable-review-form",
+      "title": "Consulting Deliverable Review Form for Client Approval",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-deliverable-review-form?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-deliverable-review-form/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "consulting-diagnostic-report-example",
+      "title": "Consulting Diagnostic Report Example for Repair Intake",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-diagnostic-report-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-diagnostic-report-example/cover.webp",
+      "formats": [
+        "docx",
+        "pdf"
+      ]
+    },
+    {
+      "slug": "consulting-engagement-scoping-questionnaire",
+      "title": "Consulting Engagement Scoping Questionnaire",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-engagement-scoping-questionnaire?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-engagement-scoping-questionnaire/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "consulting-interview-synthesis-skill",
+      "title": "Consulting Interview Synthesis Skill for Conflicting Accounts",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-interview-synthesis-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-interview-synthesis-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "consulting-proposal-template",
+      "title": "Consulting Proposal Template for a Fixed Fee",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-proposal-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-proposal-template/cover.webp",
+      "formats": [
+        "docx",
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "consulting-resource-allocation-template",
+      "title": "Consulting Resource Allocation Template by Week",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-resource-allocation-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-resource-allocation-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "consulting-retainer-tracker",
+      "title": "Consulting Retainer Tracker for Prepaid Hours",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-retainer-tracker?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-retainer-tracker/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "consulting-timesheet-reconciliation-skill",
+      "title": "Consulting Timesheet Reconciliation Skill",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-timesheet-reconciliation-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-timesheet-reconciliation-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "consulting-travel-expense-estimate-template",
+      "title": "Consulting Travel Expense Estimate Template",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-travel-expense-estimate-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-travel-expense-estimate-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "consulting-work-plan-template",
+      "title": "Consulting Work Plan Template for a Four-Week Review",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/consulting-work-plan-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/consulting-work-plan-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "contract-reference-permission-register",
       "title": "Contract Reference Permission Register",
       "kind": "template",
@@ -1123,6 +1383,20 @@
         "docx",
         "md",
         "zip"
+      ]
+    },
+    {
+      "slug": "data-dictionary-template",
+      "title": "Data Dictionary Template for Field Validation",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/data-dictionary-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/data-dictionary-template/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -1309,6 +1583,22 @@
       ]
     },
     {
+      "slug": "duplicate-bidder-question-detection-skill",
+      "title": "Duplicate Bidder Question Detection Skill",
+      "kind": "skill",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/duplicate-bidder-question-detection-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/duplicate-bidder-question-detection-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
       "slug": "editable-technical-proposal-for-a-software-feature",
       "title": "Editable Software Feature Proposal (DOCX)",
       "kind": "template",
@@ -1424,6 +1714,22 @@
       "cover_url": "https://noumi.ai/assets/free-library/enterprise-solution-overview-and-value-deck/cover.webp",
       "formats": [
         "pptx"
+      ]
+    },
+    {
+      "slug": "equipment-quote-normalization-skill",
+      "title": "Equipment Quote Normalization Skill for Packs and Singles",
+      "kind": "skill",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/equipment-quote-normalization-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/equipment-quote-normalization-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
       ]
     },
     {
@@ -1636,6 +1942,20 @@
       ]
     },
     {
+      "slug": "fiber-splice-schedule-template",
+      "title": "Fiber Splice Schedule Template for Tray and Core Assignments",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/fiber-splice-schedule-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/fiber-splice-schedule-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "final-bid-signature-and-version-checklist",
       "title": "Final Bid Signature and Version Checklist",
       "kind": "template",
@@ -1827,6 +2147,20 @@
       ]
     },
     {
+      "slug": "how-to-calibrate-rfp-evaluators",
+      "title": "How to Calibrate RFP Evaluators",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-calibrate-rfp-evaluators?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-calibrate-rfp-evaluators/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
       "slug": "how-to-check-a-software-quote-against-delivery-costs",
       "title": "Check a Software Quote Against Delivery Costs",
       "kind": "template",
@@ -1838,6 +2172,21 @@
       "cover_url": "https://noumi.ai/assets/free-library/how-to-check-a-software-quote-against-delivery-costs/cover.webp",
       "formats": [
         "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-choose-between-fixed-fee-and-time-and-materials",
+      "title": "How to Choose Between a Fixed Fee and Time and Materials",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-choose-between-fixed-fee-and-time-and-materials?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-choose-between-fixed-fee-and-time-and-materials/cover.webp",
+      "formats": [
+        "pdf",
+        "xlsx"
       ]
     },
     {
@@ -1864,6 +2213,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/how-to-decide-whether-to-wait-for-bid-evidence?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/how-to-decide-whether-to-wait-for-bid-evidence/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-document-an-as-built-network-drawing",
+      "title": "How to Document an As-Built Network Drawing",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-document-an-as-built-network-drawing?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-document-an-as-built-network-drawing/cover.webp",
       "formats": [
         "pdf"
       ]
@@ -1911,6 +2274,20 @@
       ]
     },
     {
+      "slug": "how-to-estimate-the-impact-of-a-missed-dependency",
+      "title": "How to Estimate the Impact of a Missed Dependency",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-estimate-the-impact-of-a-missed-dependency?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-estimate-the-impact-of-a-missed-dependency/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
       "slug": "how-to-explain-an-abnormally-low-software-bid",
       "title": "Abnormally Low Software Bid Clarification Guide",
       "kind": "template",
@@ -1934,6 +2311,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/how-to-explain-migration-risk-in-an-implementation-proposal?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/how-to-explain-migration-risk-in-an-implementation-proposal/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-read-a-network-floor-plan-legend",
+      "title": "How to Read a Network Floor Plan Legend and Count Ports",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-read-a-network-floor-plan-legend?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-read-a-network-floor-plan-legend/cover.webp",
       "formats": [
         "pdf"
       ]
@@ -2009,6 +2400,48 @@
       ]
     },
     {
+      "slug": "how-to-run-a-requirements-playback-session",
+      "title": "How to Run a Requirements Playback Session",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-run-a-requirements-playback-session?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-run-a-requirements-playback-session/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-scope-a-paid-discovery-phase",
+      "title": "How to Scope a Paid Discovery Phase",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-scope-a-paid-discovery-phase?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-scope-a-paid-discovery-phase/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-set-minimum-requirements-for-a-software-rfp",
+      "title": "How to Set Minimum Requirements for a Software RFP",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-set-minimum-requirements-for-a-software-rfp?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-set-minimum-requirements-for-a-software-rfp/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
       "slug": "how-to-split-a-service-commitment-across-proposal-volumes",
       "title": "How to Split a Service Commitment Across Proposal Volumes",
       "kind": "template",
@@ -2032,6 +2465,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/how-to-state-and-test-migration-pricing-assumptions?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/how-to-state-and-test-migration-pricing-assumptions/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-trace-a-cable-with-inconsistent-labels",
+      "title": "How to Trace a Cable with Inconsistent Labels",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-trace-a-cable-with-inconsistent-labels?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-trace-a-cable-with-inconsistent-labels/cover.webp",
       "formats": [
         "pdf"
       ]
@@ -2107,6 +2554,20 @@
       ]
     },
     {
+      "slug": "how-to-write-a-steering-committee-decision-request",
+      "title": "How to Write a Steering Committee Decision Request",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-write-a-steering-committee-decision-request?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-write-a-steering-committee-decision-request/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
       "slug": "how-to-write-a-technical-proposal-from-a-buyer-request",
       "title": "A Four-Part Guide to Writing a Testable Technical Proposal",
       "kind": "template",
@@ -2118,6 +2579,35 @@
       "cover_url": "https://noumi.ai/assets/free-library/how-to-write-a-technical-proposal-from-a-buyer-request/cover.webp",
       "formats": [
         "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-write-a-vendor-debrief-after-an-rfp",
+      "title": "How to Write a Vendor Debrief After an RFP",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-write-a-vendor-debrief-after-an-rfp?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-write-a-vendor-debrief-after-an-rfp/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "how-to-write-acceptance-criteria-in-given-when-then",
+      "title": "How to Write Acceptance Criteria in Given, When, Then",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/how-to-write-acceptance-criteria-in-given-when-then?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/how-to-write-acceptance-criteria-in-given-when-then/cover.webp",
+      "formats": [
+        "pdf",
+        "xlsx"
       ]
     },
     {
@@ -2355,6 +2845,20 @@
       ]
     },
     {
+      "slug": "it-equipment-bill-of-materials-template",
+      "title": "IT Equipment Bill of Materials Template and Camera BOQ",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/it-equipment-bill-of-materials-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/it-equipment-bill-of-materials-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "it-lifecycle-cost-benefit-comparison-workbook",
       "title": "Rank IT options with a lifecycle cost-benefit workbook",
       "kind": "template",
@@ -2380,6 +2884,20 @@
       "cover_url": "https://noumi.ai/assets/free-library/it-request-for-quotation-pricing-schedule/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "it-site-visit-report-template",
+      "title": "IT Site Visit Report Template with a Completed Word Example",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/it-site-visit-report-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/it-site-visit-report-template/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -2497,6 +3015,22 @@
       "cover_url": "https://noumi.ai/assets/free-library/medcheck-technical-bid-and-evidence-index/cover.webp",
       "formats": [
         "pdf"
+      ]
+    },
+    {
+      "slug": "meeting-action-item-extraction-skill",
+      "title": "Meeting Action Item Extraction Skill",
+      "kind": "skill",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/meeting-action-item-extraction-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/meeting-action-item-extraction-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
       ]
     },
     {
@@ -2763,6 +3297,92 @@
       ]
     },
     {
+      "slug": "network-demarcation-point-example",
+      "title": "Network Demarcation Point Example for a Failed Circuit",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-demarcation-point-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-demarcation-point-example/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "network-drawing-revision-comparison-skill",
+      "title": "Network Drawing Revision Comparison Skill for Cable Changes",
+      "kind": "skill",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-drawing-revision-comparison-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-drawing-revision-comparison-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "network-equipment-receiving-checklist",
+      "title": "Network Equipment Receiving Checklist by Serial Number",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-equipment-receiving-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-equipment-receiving-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "network-installation-punch-list",
+      "title": "Network Installation Punch List with Retest and Closure Checks",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-installation-punch-list?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-installation-punch-list/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "network-rack-elevation-template",
+      "title": "Network Rack Elevation Template for Front and Rear Equipment",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-rack-elevation-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-rack-elevation-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "network-site-survey-checklist",
+      "title": "Network Site Survey Checklist for a Switch Upgrade",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/network-site-survey-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/network-site-survey-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "nist-ai-600-1-generative-ai-profile",
       "title": "Scope generative AI controls with NIST AI 600-1 PDF",
       "kind": "template",
@@ -2790,6 +3410,21 @@
         "docx",
         "md",
         "zip"
+      ]
+    },
+    {
+      "slug": "one-page-project-status-report",
+      "title": "One-Page Project Status Report Template for Leadership",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/one-page-project-status-report?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/one-page-project-status-report/cover.webp",
+      "formats": [
+        "docx",
+        "xlsx"
       ]
     },
     {
@@ -2838,6 +3473,35 @@
       ]
     },
     {
+      "slug": "patch-panel-port-map-template",
+      "title": "Patch Panel Port Map Template for Tracing Desk Jacks",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/patch-panel-port-map-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/patch-panel-port-map-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "phased-software-rollout-proposal-example",
+      "title": "Phased Software Rollout Proposal Example",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/phased-software-rollout-proposal-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/phased-software-rollout-proposal-example/cover.webp",
+      "formats": [
+        "pdf",
+        "xlsx"
+      ]
+    },
+    {
       "slug": "poc-executive-readout-and-stakeholder-update",
       "title": "Multi-audience PoC executive readout and update skill",
       "kind": "skill",
@@ -2877,6 +3541,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/poc-technical-risk-register-and-mitigation-matrix?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/poc-technical-risk-register-and-mitigation-matrix/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "poe-power-budget-calculator",
+      "title": "PoE Power Budget Calculator for Switches and Ports",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/poe-power-budget-calculator?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/poe-power-budget-calculator/cover.webp",
       "formats": [
         "xlsx"
       ]
@@ -2958,6 +3636,20 @@
       ]
     },
     {
+      "slug": "professional-services-rate-card-template",
+      "title": "Professional Services Rate Card Template",
+      "kind": "template",
+      "stage_slug": "business-case-roi",
+      "stage_name": "Business case & ROI",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/professional-services-rate-card-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/professional-services-rate-card-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "project-business-case-approval-document",
       "title": "Formal project business case approval template in Word",
       "kind": "template",
@@ -2967,6 +3659,88 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/project-business-case-approval-document?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/project-business-case-approval-document/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-communication-plan-template",
+      "title": "Project Communication Plan Template for Missed Replies",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-communication-plan-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-communication-plan-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-decision-log-template",
+      "title": "Project Decision Log Template for Superseded Choices",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-decision-log-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-decision-log-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-glossary-template",
+      "title": "Project Glossary Template for Conflicting Business Terms",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-glossary-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-glossary-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-handover-template",
+      "title": "Project Handover Template for Excel",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-handover-template?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "project-meeting-minutes-template",
+      "title": "Project Meeting Minutes Template With Open Actions",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-meeting-minutes-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-meeting-minutes-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "project-raid-log-template",
+      "title": "Project RAID Log Template With Linked Issues",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/project-raid-log-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/project-raid-log-template/cover.webp",
       "formats": [
         "docx"
       ]
@@ -3109,6 +3883,34 @@
       ]
     },
     {
+      "slug": "requirements-prioritization-matrix",
+      "title": "Requirements Prioritization Matrix for Release Planning",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/requirements-prioritization-matrix?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/requirements-prioritization-matrix/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "requirements-review-checklist",
+      "title": "Requirements Review Checklist for Drawings and Specifications",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/requirements-review-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/requirements-review-checklist/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "requirements-revision-log",
       "title": "Requirements Revision Log Template",
       "kind": "template",
@@ -3120,6 +3922,35 @@
       "cover_url": "https://noumi.ai/assets/free-library/requirements-revision-log/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "requirements-workshop-agenda-template",
+      "title": "Requirements Workshop Agenda Template for One Decision",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/requirements-workshop-agenda-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/requirements-workshop-agenda-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "requirements-workshop-readout-example",
+      "title": "Requirements Workshop Readout Example for a Disputed Rule",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/requirements-workshop-readout-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/requirements-workshop-readout-example/cover.webp",
+      "formats": [
+        "docx",
+        "pdf"
       ]
     },
     {
@@ -3165,6 +3996,20 @@
       ]
     },
     {
+      "slug": "rfp-clarification-bulletin-template",
+      "title": "RFP Clarification Bulletin Template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-clarification-bulletin-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-clarification-bulletin-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "rfp-compliance-matrix-excel-skill",
       "title": "Build an Excel RFP compliance matrix with AI",
       "kind": "skill",
@@ -3195,6 +4040,20 @@
       ]
     },
     {
+      "slug": "rfp-cover-letter-template",
+      "title": "RFP Cover Letter Template and Example",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-cover-letter-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-cover-letter-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "rfp-draft-coverage-review-skill",
       "title": "RFP Draft Coverage Review Skill",
       "kind": "skill",
@@ -3208,6 +4067,36 @@
         "md",
         "pdf",
         "zip"
+      ]
+    },
+    {
+      "slug": "rfp-evaluation-criteria-extraction-skill",
+      "title": "RFP Evaluation Criteria Extraction Skill",
+      "kind": "skill",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-evaluation-criteria-extraction-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-evaluation-criteria-extraction-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "rfp-evaluator-conflict-of-interest-form",
+      "title": "RFP Evaluator Conflict of Interest Form",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-evaluator-conflict-of-interest-form?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-evaluator-conflict-of-interest-form/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -3255,6 +4144,20 @@
       ]
     },
     {
+      "slug": "rfp-project-plan-template",
+      "title": "RFP Project Plan Template for Bid Teams",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-project-plan-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-project-plan-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "rfp-response-and-exhibit-index",
       "title": "RFP Response and Exhibit Index",
       "kind": "template",
@@ -3266,6 +4169,20 @@
       "cover_url": "https://noumi.ai/assets/free-library/rfp-response-and-exhibit-index/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "rfp-shortlist-recommendation-example",
+      "title": "RFP Shortlist Recommendation Example",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/rfp-shortlist-recommendation-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/rfp-shortlist-recommendation-example/cover.webp",
+      "formats": [
+        "pdf"
       ]
     },
     {
@@ -3294,6 +4211,20 @@
       "cover_url": "https://noumi.ai/assets/free-library/rfq-price-schedule-by-buyer-line/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "saas-implementation-readiness-questionnaire",
+      "title": "SaaS Implementation Readiness Questionnaire",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/saas-implementation-readiness-questionnaire?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/saas-implementation-readiness-questionnaire/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -3365,8 +4296,9 @@
       "author": "Noumi",
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/sales-demo-environment-checklist?utm_source=github-resources",
-      "cover_url": null,
+      "cover_url": "https://noumi.ai/assets/free-library/sales-demo-environment-checklist/supplements/demo-rehearsal-and-recovery-docx/page-1.webp",
       "formats": [
+        "docx",
         "xlsx"
       ]
     },
@@ -3447,6 +4379,20 @@
       ]
     },
     {
+      "slug": "server-room-access-request-form",
+      "title": "Server Room Access Request Form with Visitor Checkout",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/server-room-access-request-form?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/server-room-access-request-form/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "service-boundary-design-comparison-skill",
       "title": "Service Boundary Design Comparison Skill",
       "kind": "skill",
@@ -3503,6 +4449,50 @@
       "cover_url": "https://noumi.ai/assets/free-library/signed-commitment-handover-register/cover.webp",
       "formats": [
         "xlsx"
+      ]
+    },
+    {
+      "slug": "single-responsive-bid-evaluation-example",
+      "title": "Single Responsive Bid Evaluation Example",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/single-responsive-bid-evaluation-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/single-responsive-bid-evaluation-example/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "site-readiness-exception-report-example",
+      "title": "Site Readiness Exception Report Example for a Rack Delivery",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/site-readiness-exception-report-example?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/site-readiness-exception-report-example/cover.webp",
+      "formats": [
+        "pdf"
+      ]
+    },
+    {
+      "slug": "site-survey-photo-matching-skill",
+      "title": "Site Survey Photo Matching Skill for Field Registers",
+      "kind": "skill",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/site-survey-photo-matching-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/site-survey-photo-matching-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
       ]
     },
     {
@@ -3610,6 +4600,20 @@
       ]
     },
     {
+      "slug": "software-license-entitlement-tracker",
+      "title": "Software License Entitlement Tracker by Plan",
+      "kind": "template",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-license-entitlement-tracker?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-license-entitlement-tracker/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
       "slug": "software-performance-requirements-worksheet",
       "title": "Software Performance Requirements Worksheet",
       "kind": "template",
@@ -3638,6 +4642,53 @@
       ]
     },
     {
+      "slug": "software-plan-limits-extraction-skill",
+      "title": "Software Plan Limits Extraction Skill",
+      "kind": "skill",
+      "stage_slug": "competitive-battlecards",
+      "stage_name": "Competitive intelligence",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-plan-limits-extraction-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-plan-limits-extraction-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
+      "slug": "software-proposal-template",
+      "title": "Software Proposal Template and SaaS Pricing Example",
+      "kind": "template",
+      "stage_slug": "proposal-sow-handoff",
+      "stage_name": "Proposal, SOW & handoff",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-proposal-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-proposal-template/cover.webp",
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "software-request-for-proposal-template",
+      "title": "Software RFP Template for Buyers",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-request-for-proposal-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-request-for-proposal-template/cover.webp",
+      "formats": [
+        "docx",
+        "xlsx"
+      ]
+    },
+    {
       "slug": "software-reseller-rfp-response-training-case",
       "title": "Software Reseller RFP Response Training Case",
       "kind": "template",
@@ -3649,6 +4700,20 @@
       "cover_url": "https://noumi.ai/assets/free-library/software-reseller-rfp-response-training-case/cover.webp",
       "formats": [
         "pdf"
+      ]
+    },
+    {
+      "slug": "software-rfi-template-for-buyers",
+      "title": "Software RFI Template for Buyers",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/software-rfi-template-for-buyers?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/software-rfi-template-for-buyers/cover.webp",
+      "formats": [
+        "docx"
       ]
     },
     {
@@ -3752,6 +4817,20 @@
       "formats": [
         "md",
         "zip"
+      ]
+    },
+    {
+      "slug": "swimlane-diagram-template",
+      "title": "Editable Swimlane Diagram Template for a Three-Team Handoff",
+      "kind": "template",
+      "stage_slug": "architecture-diagrams",
+      "stage_name": "Architecture & diagrams",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/swimlane-diagram-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/swimlane-diagram-template/cover.webp",
+      "formats": [
+        "drawio"
       ]
     },
     {
@@ -3918,6 +4997,18 @@
       ]
     },
     {
+      "slug": "templates?page=10",
+      "title": "Templates?Page=10",
+      "kind": "template",
+      "stage_slug": "general",
+      "stage_name": "Free Library",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/templates?page=10?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
       "slug": "templates?page=2",
       "title": "Templates?Page=2",
       "kind": "template",
@@ -3986,6 +5077,30 @@
       "author": "See resource page",
       "license": "See resource page",
       "url": "https://noumi.ai/resources/templates?page=7?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "templates?page=8",
+      "title": "Templates?Page=8",
+      "kind": "template",
+      "stage_slug": "general",
+      "stage_name": "Free Library",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/templates?page=8?utm_source=github-resources",
+      "cover_url": null,
+      "formats": []
+    },
+    {
+      "slug": "templates?page=9",
+      "title": "Templates?Page=9",
+      "kind": "template",
+      "stage_slug": "general",
+      "stage_name": "Free Library",
+      "author": "See resource page",
+      "license": "See resource page",
+      "url": "https://noumi.ai/resources/templates?page=9?utm_source=github-resources",
       "cover_url": null,
       "formats": []
     },
@@ -4063,6 +5178,20 @@
       ]
     },
     {
+      "slug": "use-case-specification-template",
+      "title": "Use Case Specification Template With Alternate Flows",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/use-case-specification-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/use-case-specification-template/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
       "slug": "user-acceptance-test-plan-and-sign-off-workbook",
       "title": "UAT test plan and go-live sign-off workbook in Excel",
       "kind": "template",
@@ -4089,6 +5218,62 @@
       "formats": [
         "docx",
         "md",
+        "zip"
+      ]
+    },
+    {
+      "slug": "vendor-demo-scorecard-template",
+      "title": "Vendor Demo Scorecard Template",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/vendor-demo-scorecard-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/vendor-demo-scorecard-template/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "vendor-escalation-email-template",
+      "title": "Vendor Escalation Email Example for a Late Delivery",
+      "kind": "template",
+      "stage_slug": "discovery-qualification",
+      "stage_name": "Discovery & qualification",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/vendor-escalation-email-template?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/vendor-escalation-email-template/cover.webp",
+      "formats": []
+    },
+    {
+      "slug": "vendor-reference-check-questionnaire",
+      "title": "Vendor Reference Check Questionnaire",
+      "kind": "template",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/vendor-reference-check-questionnaire?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/vendor-reference-check-questionnaire/cover.webp",
+      "formats": [
+        "docx"
+      ]
+    },
+    {
+      "slug": "vendor-response-comparison-skill",
+      "title": "Vendor Response Comparison Skill",
+      "kind": "skill",
+      "stage_slug": "rfp-security-compliance",
+      "stage_name": "RFP, security & compliance",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/vendor-response-comparison-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/vendor-response-comparison-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
         "zip"
       ]
     },
@@ -4124,6 +5309,22 @@
       ]
     },
     {
+      "slug": "weekly-status-change-detection-skill",
+      "title": "Weekly Status Change Detection Skill",
+      "kind": "skill",
+      "stage_slug": "presales-ops-qbr",
+      "stage_name": "Presales ops & QBR",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/weekly-status-change-detection-skill?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/weekly-status-change-detection-skill/cover.webp",
+      "formats": [
+        "md",
+        "pdf",
+        "zip"
+      ]
+    },
+    {
       "slug": "weighted-competitor-feature-and-tco-evaluation",
       "title": "Weighted multi-competitor feature and TCO Excel matrix",
       "kind": "template",
@@ -4147,6 +5348,20 @@
       "license": "Free to use and adapt",
       "url": "https://noumi.ai/resources/weighted-it-vendor-evaluation-scorecard?utm_source=github-resources",
       "cover_url": "https://noumi.ai/assets/free-library/weighted-it-vendor-evaluation-scorecard/cover.webp",
+      "formats": [
+        "xlsx"
+      ]
+    },
+    {
+      "slug": "wireless-access-point-installation-checklist",
+      "title": "Wireless Access Point Installation Checklist for Handover",
+      "kind": "template",
+      "stage_slug": "integration-api-migration",
+      "stage_name": "Integration & migration",
+      "author": "Noumi",
+      "license": "Free to use and adapt",
+      "url": "https://noumi.ai/resources/wireless-access-point-installation-checklist?utm_source=github-resources",
+      "cover_url": "https://noumi.ai/assets/free-library/wireless-access-point-installation-checklist/cover.webp",
       "formats": [
         "xlsx"
       ]

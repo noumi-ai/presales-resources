@@ -1,4 +1,4 @@
-# Competitive intelligence — Free Presales Templates & AI Skills (12 Assets)
+# Competitive intelligence — Free Presales Templates & AI Skills (13 Assets)
 
 > Buyer-focused battlecards, pricing trackers, and technical competitive profiling
 > Browse interactive previews & zero-signup downloads: **[noumi.ai/resources/competitive-battlecards](https://noumi.ai/resources/competitive-battlecards?utm_source=github-resources)** · [← Back to All 10 Stages](../README.md)
@@ -17,3 +17,4 @@
 | **Competitor pricing and docs change diff skill** | `AI Skill` | Firecrawl · `ISC` | Solutions engineers feed target URLs and baseline snapshots into this skill to produce a dated pricing and documentation diff report befo... | [Preview & Download →](https://noumi.ai/resources/competitor-pricing-and-documentation-monitoring?utm_source=github-resources) |
 | **Win-loss interview synthesis and quarterly review skill** | `AI Skill` | Anthropic · `Apache-2.0` | Presales leaders run this SKILL.md instruction set inside a compatible AI assistant with deal transcripts and CRM exports to draft a quar... | [Preview & Download →](https://noumi.ai/resources/quarterly-win-loss-interview-analysis-skill?utm_source=github-resources) |
 | **Presales objection library and deal brief skill** | `AI Skill` | Corey Haines · `MIT` | Presales and enablement leads feed raw deal objections and product proof into this skill to create diagnostic response scripts for active... | [Preview & Download →](https://noumi.ai/resources/sales-enablement-objection-library-skill?utm_source=github-resources) |
+| **Software Plan Limits Extraction Skill** | `AI Skill` | Noumi · `Free to use and adapt` | Use Python to check whether a usage cap applies per person or per team and flag unpriced excess usage. | [Preview & Download →](https://noumi.ai/resources/software-plan-limits-extraction-skill?utm_source=github-resources) |
